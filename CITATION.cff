@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or protocol, please cite it as below."
+title: "Partitioning Leakage versus Cross-Rig Domain Shift in Vibration-Based Bearing Fault Diagnosis: A Preregistered Factorial Audit (code and protocol)"
+type: software
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+authors:
+  - family-names: Omarli
+    given-names: Ozal
+    orcid: "https://orcid.org/0009-0009-4351-6481"
+    affiliation: "OSTİM Technical University, Ankara, Türkiye"
+  - family-names: Arı
+    given-names: Ali
+    affiliation: "OSTİM Technical University, Ankara, Türkiye"
+keywords:
+  - bearing fault diagnosis
+  - data leakage
+  - domain shift
+  - prognostics and health management
+  - preregistration
+  - reproducibility

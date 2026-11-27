@@ -1,0 +1,31 @@
+[project]
+name = "bearing_leakage_audit"
+version = "1.0.0"
+description = "Preregistered 2x2 factorial audit of partitioning leakage vs. cross-rig domain shift in vibration-based bearing fault diagnosis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "h5py>=3.16.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "pypdf>=6.21.4",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "torch==2.11.0",
+    "xgboost>=3.4.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+# CUDA 12.8 build of PyTorch used for all experiments (torch 2.11.0+cu128); PyPI only ships CPU wheels for Windows.
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
