@@ -1,0 +1,95 @@
+CWRU order windows (5152, 2048) core windows (5102, 2048) same bearing groups: True same recordings: True
+Paderborn order windows (15006, 2048) core windows (15370, 2048) same bearing groups: True same recordings: True
+HUST order windows (2700, 2048) core windows (2700, 2048) same bearing groups: True same recordings: True
+CWRU s42 OT-1D-CNN: B1 F1 0.5297  (38s)
+CWRU s42 OT-WDCNN: B1 F1 0.2796  (43s)
+CWRU s42 OT-ResNet-1D: B1 F1 0.4689  (51s)
+CWRU s42 Env-MLP: B1 F1 0.6473  (53s)
+CWRU s1042 OT-1D-CNN: B1 F1 0.3313  (58s)
+CWRU s1042 OT-WDCNN: B1 F1 0.5115  (62s)
+CWRU s1042 OT-ResNet-1D: B1 F1 0.6952  (71s)
+CWRU s1042 Env-MLP: B1 F1 0.8701  (72s)
+CWRU s2042 OT-1D-CNN: B1 F1 0.4013  (74s)
+CWRU s2042 OT-WDCNN: B1 F1 0.3113  (76s)
+CWRU s2042 OT-ResNet-1D: B1 F1 0.1284  (83s)
+CWRU s2042 Env-MLP: B1 F1 0.5331  (85s)
+CWRU s3042 OT-1D-CNN: B1 F1 0.5602  (88s)
+CWRU s3042 OT-WDCNN: B1 F1 0.4750  (90s)
+CWRU s3042 OT-ResNet-1D: B1 F1 0.2133  (96s)
+CWRU s3042 Env-MLP: B1 F1 0.9958  (97s)
+CWRU s4042 OT-1D-CNN: B1 F1 0.6000  (100s)
+CWRU s4042 OT-WDCNN: B1 F1 0.8152  (102s)
+CWRU s4042 OT-ResNet-1D: B1 F1 0.6000  (108s)
+CWRU s4042 Env-MLP: B1 F1 0.6116  (111s)
+Paderborn s42 OT-1D-CNN: B1 F1 0.2694  (116s)
+Paderborn s42 OT-WDCNN: B1 F1 0.2864  (121s)
+Paderborn s42 OT-ResNet-1D: B1 F1 0.2666  (138s)
+Paderborn s42 Env-MLP: B1 F1 0.5574  (140s)
+Paderborn s1042 OT-1D-CNN: B1 F1 0.1829  (148s)
+Paderborn s1042 OT-WDCNN: B1 F1 0.6118  (152s)
+Paderborn s1042 OT-ResNet-1D: B1 F1 0.6307  (168s)
+Paderborn s1042 Env-MLP: B1 F1 0.7236  (171s)
+Paderborn s2042 OT-1D-CNN: B1 F1 0.5517  (178s)
+Paderborn s2042 OT-WDCNN: B1 F1 0.5115  (182s)
+Paderborn s2042 OT-ResNet-1D: B1 F1 0.5393  (199s)
+Paderborn s2042 Env-MLP: B1 F1 0.5360  (202s)
+Paderborn s3042 OT-1D-CNN: B1 F1 0.2332  (209s)
+Paderborn s3042 OT-WDCNN: B1 F1 0.2553  (213s)
+Paderborn s3042 OT-ResNet-1D: B1 F1 0.2347  (250s)
+Paderborn s3042 Env-MLP: B1 F1 0.5905  (252s)
+Paderborn s4042 OT-1D-CNN: B1 F1 0.5374  (258s)
+Paderborn s4042 OT-WDCNN: B1 F1 0.4673  (264s)
+Paderborn s4042 OT-ResNet-1D: B1 F1 0.6443  (297s)
+Paderborn s4042 Env-MLP: B1 F1 0.7434  (300s)
+HUST s42 OT-1D-CNN: B1 F1 0.1667  (301s)
+HUST s42 OT-WDCNN: B1 F1 0.5556  (302s)
+HUST s42 OT-ResNet-1D: B1 F1 0.5556  (306s)
+HUST s42 Env-MLP: B1 F1 0.5653  (306s)
+HUST s1042 OT-1D-CNN: B1 F1 0.5556  (308s)
+HUST s1042 OT-WDCNN: B1 F1 0.5488  (309s)
+HUST s1042 OT-ResNet-1D: B1 F1 0.5556  (312s)
+HUST s1042 Env-MLP: B1 F1 0.4266  (313s)
+HUST s2042 OT-1D-CNN: B1 F1 0.1667  (315s)
+HUST s2042 OT-WDCNN: B1 F1 0.4513  (316s)
+HUST s2042 OT-ResNet-1D: B1 F1 0.3592  (321s)
+HUST s2042 Env-MLP: B1 F1 0.4396  (321s)
+HUST s3042 OT-1D-CNN: B1 F1 0.6522  (323s)
+HUST s3042 OT-WDCNN: B1 F1 0.8327  (324s)
+HUST s3042 OT-ResNet-1D: B1 F1 0.2218  (330s)
+HUST s3042 Env-MLP: B1 F1 0.5503  (331s)
+HUST s4042 OT-1D-CNN: B1 F1 0.4882  (332s)
+HUST s4042 OT-WDCNN: B1 F1 0.4205  (333s)
+HUST s4042 OT-ResNet-1D: B1 F1 0.5440  (337s)
+HUST s4042 Env-MLP: B1 F1 0.4818  (337s)
+{
+  "spr": 512,
+  "window": "2048 angle-domain samples = 4 revolutions, 50% overlap, <=60 per recording",
+  "mean_macro_f1": {
+    "B1_InDataset": {
+      "Env-MLP": 0.6182,
+      "OT-1D-CNN": 0.4151,
+      "OT-ResNet-1D": 0.4438,
+      "OT-WDCNN": 0.4889
+    },
+    "B2_CrossDataset": {
+      "Env-MLP": 0.4394,
+      "OT-1D-CNN": 0.304,
+      "OT-ResNet-1D": 0.3125,
+      "OT-WDCNN": 0.3367
+    }
+  },
+  "mean_ece": {
+    "B1_InDataset": {
+      "Env-MLP": 0.1798,
+      "OT-1D-CNN": 0.3949,
+      "OT-ResNet-1D": 0.4378,
+      "OT-WDCNN": 0.3325
+    },
+    "B2_CrossDataset": {
+      "Env-MLP": 0.3006,
+      "OT-1D-CNN": 0.4208,
+      "OT-ResNet-1D": 0.5185,
+      "OT-WDCNN": 0.353
+    }
+  }
+}

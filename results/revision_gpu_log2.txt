@@ -1,0 +1,79 @@
+[     2s] dense CWRU (10200, 2048)
+[     2s] dense Paderborn (30725, 2048)
+[     2s] dense HUST (5400, 2048)
+[    17s] strong CWRU 42 1D-CNN
+[    31s] strong CWRU 42 WDCNN
+[    67s] strong CWRU 42 ResNet-1D
+[    79s] strong CWRU 42 FFT-1D-CNN
+[    89s] strong CWRU 1042 1D-CNN
+[   101s] strong CWRU 1042 WDCNN
+[   133s] strong CWRU 1042 ResNet-1D
+[   143s] strong CWRU 1042 FFT-1D-CNN
+[   153s] strong CWRU 2042 1D-CNN
+[   165s] strong CWRU 2042 WDCNN
+[   195s] strong CWRU 2042 ResNet-1D
+[   208s] strong CWRU 2042 FFT-1D-CNN
+[   220s] strong CWRU 3042 1D-CNN
+[   234s] strong CWRU 3042 WDCNN
+[   265s] strong CWRU 3042 ResNet-1D
+[   275s] strong CWRU 3042 FFT-1D-CNN
+[   287s] strong CWRU 4042 1D-CNN
+[   298s] strong CWRU 4042 WDCNN
+[   330s] strong CWRU 4042 ResNet-1D
+[   341s] strong CWRU 4042 FFT-1D-CNN
+[   371s] strong Paderborn 42 1D-CNN
+[   403s] strong Paderborn 42 WDCNN
+[   490s] strong Paderborn 42 ResNet-1D
+[   518s] strong Paderborn 42 FFT-1D-CNN
+[   547s] strong Paderborn 1042 1D-CNN
+[   579s] strong Paderborn 1042 WDCNN
+[   666s] strong Paderborn 1042 ResNet-1D
+[   693s] strong Paderborn 1042 FFT-1D-CNN
+[   723s] strong Paderborn 2042 1D-CNN
+[   757s] strong Paderborn 2042 WDCNN
+[   845s] strong Paderborn 2042 ResNet-1D
+[   873s] strong Paderborn 2042 FFT-1D-CNN
+[   902s] strong Paderborn 3042 1D-CNN
+[   937s] strong Paderborn 3042 WDCNN
+[  1024s] strong Paderborn 3042 ResNet-1D
+[  1051s] strong Paderborn 3042 FFT-1D-CNN
+[  1079s] strong Paderborn 4042 1D-CNN
+[  1111s] strong Paderborn 4042 WDCNN
+[  1197s] strong Paderborn 4042 ResNet-1D
+[  1223s] strong Paderborn 4042 FFT-1D-CNN
+[  1229s] strong HUST 42 1D-CNN
+[  1235s] strong HUST 42 WDCNN
+[  1253s] strong HUST 42 ResNet-1D
+[  1258s] strong HUST 42 FFT-1D-CNN
+[  1263s] strong HUST 1042 1D-CNN
+[  1269s] strong HUST 1042 WDCNN
+[  1287s] strong HUST 1042 ResNet-1D
+[  1292s] strong HUST 1042 FFT-1D-CNN
+[  1299s] strong HUST 2042 1D-CNN
+[  1306s] strong HUST 2042 WDCNN
+[  1324s] strong HUST 2042 ResNet-1D
+[  1329s] strong HUST 2042 FFT-1D-CNN
+[  1336s] strong HUST 3042 1D-CNN
+[  1342s] strong HUST 3042 WDCNN
+[  1361s] strong HUST 3042 ResNet-1D
+[  1366s] strong HUST 3042 FFT-1D-CNN
+[  1372s] strong HUST 4042 1D-CNN
+[  1379s] strong HUST 4042 WDCNN
+[  1397s] strong HUST 4042 ResNet-1D
+[  1403s] strong HUST 4042 FFT-1D-CNN
+[  1589s] loro CWRU 42
+[  1771s] loro CWRU 1042
+[  1950s] loro CWRU 2042
+[  2131s] loro CWRU 3042
+[  2314s] loro CWRU 4042
+[  2396s] loro Paderborn 42
+[  2476s] loro Paderborn 1042
+[  2554s] loro Paderborn 2042
+[  2633s] loro Paderborn 3042
+[  2714s] loro Paderborn 4042
+[  2921s] loro HUST 42
+[  3129s] loro HUST 1042
+[  3333s] loro HUST 2042
+[  3538s] loro HUST 3042
+[  3747s] loro HUST 4042
+[  3747s] all requested stages done

@@ -1,0 +1,46 @@
+CWRU features (5102, 149)
+Paderborn features (15370, 149)
+HUST features (2700, 149)
+CWRU 42 Env-RF B1 F1 0.6959
+CWRU 42 Env-XGBoost B1 F1 0.7237
+CWRU 1042 Env-RF B1 F1 0.7561
+CWRU 1042 Env-XGBoost B1 F1 0.66
+CWRU 2042 Env-RF B1 F1 0.5078
+CWRU 2042 Env-XGBoost B1 F1 0.3415
+CWRU 3042 Env-RF B1 F1 0.8304
+CWRU 3042 Env-XGBoost B1 F1 0.6523
+CWRU 4042 Env-RF B1 F1 0.442
+CWRU 4042 Env-XGBoost B1 F1 0.4087
+Paderborn 42 Env-RF B1 F1 0.5459
+Paderborn 42 Env-XGBoost B1 F1 0.5479
+Paderborn 1042 Env-RF B1 F1 0.7386
+Paderborn 1042 Env-XGBoost B1 F1 0.7555
+Paderborn 2042 Env-RF B1 F1 0.5292
+Paderborn 2042 Env-XGBoost B1 F1 0.5059
+Paderborn 3042 Env-RF B1 F1 0.5742
+Paderborn 3042 Env-XGBoost B1 F1 0.6148
+Paderborn 4042 Env-RF B1 F1 0.6809
+Paderborn 4042 Env-XGBoost B1 F1 0.6699
+HUST 42 Env-RF B1 F1 0.4906
+HUST 42 Env-XGBoost B1 F1 0.5234
+HUST 1042 Env-RF B1 F1 0.6691
+HUST 1042 Env-XGBoost B1 F1 0.649
+HUST 2042 Env-RF B1 F1 0.2797
+HUST 2042 Env-XGBoost B1 F1 0.3304
+HUST 3042 Env-RF B1 F1 0.542
+HUST 3042 Env-XGBoost B1 F1 0.5376
+HUST 4042 Env-RF B1 F1 0.5245
+HUST 4042 Env-XGBoost B1 F1 0.5302
+{
+  "features": "fixed-Hz envelope spectrum, 145 bins 10-450 Hz + 4 scalar indicators (149), no rpm / bearing geometry",
+  "mean_macro_f1": {
+    "B1_InDataset": {
+      "Env-RF": 0.5871,
+      "Env-XGBoost": 0.5634
+    },
+    "B2_CrossDataset": {
+      "Env-RF": 0.3316,
+      "Env-XGBoost": 0.3547
+    }
+  }
+}

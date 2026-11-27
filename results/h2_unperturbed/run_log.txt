@@ -1,0 +1,457 @@
+[001/225] CWRU train_only   Env-RF      s=42 CB=0.5667 elapsed=3s
+[002/225] CWRU train_only   Env-XGBoost s=42 CB=0.6125 elapsed=9s
+[003/225] CWRU train_only   1D-CNN      s=42 CB=0.4022 elapsed=30s
+[004/225] CWRU train_only   WDCNN       s=42 CB=0.3472 elapsed=40s
+[005/225] CWRU train_only   ResNet-1D   s=42 CB=0.4513 elapsed=100s
+[006/225] CWRU train_only   Env-RF      s=1042 CB=0.7738 elapsed=102s
+[007/225] CWRU train_only   Env-XGBoost s=1042 CB=0.7095 elapsed=107s
+[008/225] CWRU train_only   1D-CNN      s=1042 CB=0.5505 elapsed=116s
+[009/225] CWRU train_only   WDCNN       s=1042 CB=0.3938 elapsed=126s
+[010/225] CWRU train_only   ResNet-1D   s=1042 CB=0.5998 elapsed=176s
+[011/225] CWRU train_only   Env-RF      s=2042 CB=0.5622 elapsed=179s
+[012/225] CWRU train_only   Env-XGBoost s=2042 CB=0.5577 elapsed=185s
+[013/225] CWRU train_only   1D-CNN      s=2042 CB=0.2070 elapsed=194s
+[014/225] CWRU train_only   WDCNN       s=2042 CB=0.2589 elapsed=200s
+[015/225] CWRU train_only   ResNet-1D   s=2042 CB=0.6140 elapsed=215s
+[016/225] CWRU train_only   Env-RF      s=3042 CB=0.8043 elapsed=217s
+[017/225] CWRU train_only   Env-XGBoost s=3042 CB=0.4954 elapsed=222s
+[018/225] CWRU train_only   1D-CNN      s=3042 CB=0.5679 elapsed=227s
+[019/225] CWRU train_only   WDCNN       s=3042 CB=0.4009 elapsed=231s
+[020/225] CWRU train_only   ResNet-1D   s=3042 CB=0.5557 elapsed=246s
+[021/225] CWRU train_only   Env-RF      s=4042 CB=0.5903 elapsed=247s
+[022/225] CWRU train_only   Env-XGBoost s=4042 CB=0.5998 elapsed=252s
+[023/225] CWRU train_only   1D-CNN      s=4042 CB=0.6996 elapsed=257s
+[024/225] CWRU train_only   WDCNN       s=4042 CB=0.7527 elapsed=261s
+[025/225] CWRU train_only   ResNet-1D   s=4042 CB=1.0000 elapsed=276s
+[026/225] CWRU global_leaky Env-RF      s=42 CB=0.5667 elapsed=277s
+[027/225] CWRU global_leaky Env-XGBoost s=42 CB=0.6125 elapsed=280s
+[028/225] CWRU global_leaky 1D-CNN      s=42 CB=0.4022 elapsed=285s
+[029/225] CWRU global_leaky WDCNN       s=42 CB=0.3473 elapsed=291s
+[030/225] CWRU global_leaky ResNet-1D   s=42 CB=0.4780 elapsed=320s
+[031/225] CWRU global_leaky Env-RF      s=1042 CB=0.7738 elapsed=322s
+[032/225] CWRU global_leaky Env-XGBoost s=1042 CB=0.7095 elapsed=326s
+[033/225] CWRU global_leaky 1D-CNN      s=1042 CB=0.5549 elapsed=332s
+[034/225] CWRU global_leaky WDCNN       s=1042 CB=0.3807 elapsed=336s
+[035/225] CWRU global_leaky ResNet-1D   s=1042 CB=0.5998 elapsed=356s
+[036/225] CWRU global_leaky Env-RF      s=2042 CB=0.5622 elapsed=358s
+[037/225] CWRU global_leaky Env-XGBoost s=2042 CB=0.5577 elapsed=362s
+[038/225] CWRU global_leaky 1D-CNN      s=2042 CB=0.2349 elapsed=366s
+[039/225] CWRU global_leaky WDCNN       s=2042 CB=0.2218 elapsed=370s
+[040/225] CWRU global_leaky ResNet-1D   s=2042 CB=0.6262 elapsed=386s
+[041/225] CWRU global_leaky Env-RF      s=3042 CB=0.8043 elapsed=387s
+[042/225] CWRU global_leaky Env-XGBoost s=3042 CB=0.4954 elapsed=392s
+[043/225] CWRU global_leaky 1D-CNN      s=3042 CB=0.5506 elapsed=397s
+[044/225] CWRU global_leaky WDCNN       s=3042 CB=0.4384 elapsed=401s
+[045/225] CWRU global_leaky ResNet-1D   s=3042 CB=0.5557 elapsed=420s
+[046/225] CWRU global_leaky Env-RF      s=4042 CB=0.5903 elapsed=422s
+[047/225] CWRU global_leaky Env-XGBoost s=4042 CB=0.5998 elapsed=426s
+[048/225] CWRU global_leaky 1D-CNN      s=4042 CB=0.6758 elapsed=432s
+[049/225] CWRU global_leaky WDCNN       s=4042 CB=0.8640 elapsed=436s
+[050/225] CWRU global_leaky ResNet-1D   s=4042 CB=1.0000 elapsed=451s
+[051/225] CWRU instance     Env-RF      s=42 CB=0.5703 elapsed=453s
+[052/225] CWRU instance     Env-XGBoost s=42 CB=0.5783 elapsed=457s
+[053/225] CWRU instance     1D-CNN      s=42 CB=0.4146 elapsed=465s
+[054/225] CWRU instance     WDCNN       s=42 CB=0.4763 elapsed=472s
+[055/225] CWRU instance     ResNet-1D   s=42 CB=0.6501 elapsed=503s
+[056/225] CWRU instance     Env-RF      s=1042 CB=0.6796 elapsed=504s
+[057/225] CWRU instance     Env-XGBoost s=1042 CB=0.6191 elapsed=510s
+[058/225] CWRU instance     1D-CNN      s=1042 CB=0.5353 elapsed=516s
+[059/225] CWRU instance     WDCNN       s=1042 CB=0.5845 elapsed=521s
+[060/225] CWRU instance     ResNet-1D   s=1042 CB=0.4415 elapsed=545s
+[061/225] CWRU instance     Env-RF      s=2042 CB=0.5523 elapsed=547s
+[062/225] CWRU instance     Env-XGBoost s=2042 CB=0.5572 elapsed=553s
+[063/225] CWRU instance     1D-CNN      s=2042 CB=0.8214 elapsed=559s
+[064/225] CWRU instance     WDCNN       s=2042 CB=0.6363 elapsed=563s
+[065/225] CWRU instance     ResNet-1D   s=2042 CB=0.8264 elapsed=581s
+[066/225] CWRU instance     Env-RF      s=3042 CB=0.6693 elapsed=582s
+[067/225] CWRU instance     Env-XGBoost s=3042 CB=0.6545 elapsed=589s
+[068/225] CWRU instance     1D-CNN      s=3042 CB=0.5557 elapsed=594s
+[069/225] CWRU instance     WDCNN       s=3042 CB=0.8209 elapsed=598s
+[070/225] CWRU instance     ResNet-1D   s=3042 CB=0.5557 elapsed=611s
+[071/225] CWRU instance     Env-RF      s=4042 CB=0.6090 elapsed=613s
+[072/225] CWRU instance     Env-XGBoost s=4042 CB=0.6031 elapsed=620s
+[073/225] CWRU instance     1D-CNN      s=4042 CB=0.5779 elapsed=633s
+[074/225] CWRU instance     WDCNN       s=4042 CB=0.8992 elapsed=637s
+[075/225] CWRU instance     ResNet-1D   s=4042 CB=0.6733 elapsed=653s
+[076/225] Paderborn train_only   Env-RF      s=42 CB=0.5565 elapsed=657s
+[077/225] Paderborn train_only   Env-XGBoost s=42 CB=0.5795 elapsed=679s
+[078/225] Paderborn train_only   1D-CNN      s=42 CB=0.2979 elapsed=690s
+[079/225] Paderborn train_only   WDCNN       s=42 CB=0.4168 elapsed=701s
+[080/225] Paderborn train_only   ResNet-1D   s=42 CB=0.3493 elapsed=734s
+[081/225] Paderborn train_only   Env-RF      s=1042 CB=0.7471 elapsed=738s
+[082/225] Paderborn train_only   Env-XGBoost s=1042 CB=0.7298 elapsed=760s
+[083/225] Paderborn train_only   1D-CNN      s=1042 CB=0.4759 elapsed=775s
+[084/225] Paderborn train_only   WDCNN       s=1042 CB=0.6668 elapsed=785s
+[085/225] Paderborn train_only   ResNet-1D   s=1042 CB=0.3145 elapsed=817s
+[086/225] Paderborn train_only   Env-RF      s=2042 CB=0.5362 elapsed=821s
+[087/225] Paderborn train_only   Env-XGBoost s=2042 CB=0.5191 elapsed=841s
+[088/225] Paderborn train_only   1D-CNN      s=2042 CB=0.5309 elapsed=852s
+[089/225] Paderborn train_only   WDCNN       s=2042 CB=0.4720 elapsed=862s
+[090/225] Paderborn train_only   ResNet-1D   s=2042 CB=0.5347 elapsed=895s
+[091/225] Paderborn train_only   Env-RF      s=3042 CB=0.5896 elapsed=899s
+[092/225] Paderborn train_only   Env-XGBoost s=3042 CB=0.6195 elapsed=920s
+[093/225] Paderborn train_only   1D-CNN      s=3042 CB=0.2120 elapsed=941s
+[094/225] Paderborn train_only   WDCNN       s=3042 CB=0.2185 elapsed=953s
+[095/225] Paderborn train_only   ResNet-1D   s=3042 CB=0.2226 elapsed=996s
+[096/225] Paderborn train_only   Env-RF      s=4042 CB=0.7366 elapsed=1000s
+[097/225] Paderborn train_only   Env-XGBoost s=4042 CB=0.7270 elapsed=1017s
+[098/225] Paderborn train_only   1D-CNN      s=4042 CB=0.5551 elapsed=1029s
+[099/225] Paderborn train_only   WDCNN       s=4042 CB=0.4695 elapsed=1039s
+[100/225] Paderborn train_only   ResNet-1D   s=4042 CB=0.7750 elapsed=1070s
+[101/225] Paderborn global_leaky Env-RF      s=42 CB=0.5565 elapsed=1074s
+[102/225] Paderborn global_leaky Env-XGBoost s=42 CB=0.5795 elapsed=1092s
+[103/225] Paderborn global_leaky 1D-CNN      s=42 CB=0.2989 elapsed=1102s
+[104/225] Paderborn global_leaky WDCNN       s=42 CB=0.4256 elapsed=1112s
+[105/225] Paderborn global_leaky ResNet-1D   s=42 CB=0.3055 elapsed=1144s
+[106/225] Paderborn global_leaky Env-RF      s=1042 CB=0.7471 elapsed=1148s
+[107/225] Paderborn global_leaky Env-XGBoost s=1042 CB=0.7298 elapsed=1173s
+[108/225] Paderborn global_leaky 1D-CNN      s=1042 CB=0.8177 elapsed=1198s
+[109/225] Paderborn global_leaky WDCNN       s=1042 CB=0.6721 elapsed=1212s
+[110/225] Paderborn global_leaky ResNet-1D   s=1042 CB=0.4700 elapsed=1250s
+[111/225] Paderborn global_leaky Env-RF      s=2042 CB=0.5362 elapsed=1255s
+[112/225] Paderborn global_leaky Env-XGBoost s=2042 CB=0.5191 elapsed=1286s
+[113/225] Paderborn global_leaky 1D-CNN      s=2042 CB=0.5304 elapsed=1298s
+[114/225] Paderborn global_leaky WDCNN       s=2042 CB=0.4789 elapsed=1310s
+[115/225] Paderborn global_leaky ResNet-1D   s=2042 CB=0.5373 elapsed=1368s
+[116/225] Paderborn global_leaky Env-RF      s=3042 CB=0.5896 elapsed=1372s
+[117/225] Paderborn global_leaky Env-XGBoost s=3042 CB=0.6195 elapsed=1399s
+[118/225] Paderborn global_leaky 1D-CNN      s=3042 CB=0.2195 elapsed=1411s
+[119/225] Paderborn global_leaky WDCNN       s=3042 CB=0.2134 elapsed=1436s
+[120/225] Paderborn global_leaky ResNet-1D   s=3042 CB=0.2297 elapsed=1484s
+[121/225] Paderborn global_leaky Env-RF      s=4042 CB=0.7366 elapsed=1488s
+[122/225] Paderborn global_leaky Env-XGBoost s=4042 CB=0.7270 elapsed=1505s
+[123/225] Paderborn global_leaky 1D-CNN      s=4042 CB=0.5495 elapsed=1516s
+[124/225] Paderborn global_leaky WDCNN       s=4042 CB=0.5033 elapsed=1527s
+[125/225] Paderborn global_leaky ResNet-1D   s=4042 CB=0.4560 elapsed=1566s
+[126/225] Paderborn instance     Env-RF      s=42 CB=0.4906 elapsed=1570s
+[127/225] Paderborn instance     Env-XGBoost s=42 CB=0.5269 elapsed=1584s
+[128/225] Paderborn instance     1D-CNN      s=42 CB=0.3208 elapsed=1595s
+[129/225] Paderborn instance     WDCNN       s=42 CB=0.4378 elapsed=1604s
+[130/225] Paderborn instance     ResNet-1D   s=42 CB=0.3489 elapsed=1635s
+[131/225] Paderborn instance     Env-RF      s=1042 CB=0.6307 elapsed=1639s
+[132/225] Paderborn instance     Env-XGBoost s=1042 CB=0.6956 elapsed=1653s
+[133/225] Paderborn instance     1D-CNN      s=1042 CB=0.5238 elapsed=1664s
+[134/225] Paderborn instance     WDCNN       s=1042 CB=0.6177 elapsed=1674s
+[135/225] Paderborn instance     ResNet-1D   s=1042 CB=0.5130 elapsed=1705s
+[136/225] Paderborn instance     Env-RF      s=2042 CB=0.4534 elapsed=1709s
+[137/225] Paderborn instance     Env-XGBoost s=2042 CB=0.4623 elapsed=1723s
+[138/225] Paderborn instance     1D-CNN      s=2042 CB=0.5205 elapsed=1734s
+[139/225] Paderborn instance     WDCNN       s=2042 CB=0.5336 elapsed=1743s
+[140/225] Paderborn instance     ResNet-1D   s=2042 CB=0.5380 elapsed=1774s
+[141/225] Paderborn instance     Env-RF      s=3042 CB=0.5451 elapsed=1778s
+[142/225] Paderborn instance     Env-XGBoost s=3042 CB=0.5555 elapsed=1792s
+[143/225] Paderborn instance     1D-CNN      s=3042 CB=0.3503 elapsed=1805s
+[144/225] Paderborn instance     WDCNN       s=3042 CB=0.3396 elapsed=1816s
+[145/225] Paderborn instance     ResNet-1D   s=3042 CB=0.3384 elapsed=1861s
+[146/225] Paderborn instance     Env-RF      s=4042 CB=0.7130 elapsed=1865s
+[147/225] Paderborn instance     Env-XGBoost s=4042 CB=0.6950 elapsed=1878s
+[148/225] Paderborn instance     1D-CNN      s=4042 CB=0.5782 elapsed=1892s
+[149/225] Paderborn instance     WDCNN       s=4042 CB=0.4121 elapsed=1901s
+[150/225] Paderborn instance     ResNet-1D   s=4042 CB=0.3668 elapsed=1935s
+[151/225] HUST train_only   Env-RF      s=42 CB=0.2383 elapsed=1936s
+[152/225] HUST train_only   Env-XGBoost s=42 CB=0.4736 elapsed=1940s
+[153/225] HUST train_only   1D-CNN      s=42 CB=0.1667 elapsed=1942s
+[154/225] HUST train_only   WDCNN       s=42 CB=0.5556 elapsed=1945s
+[155/225] HUST train_only   ResNet-1D   s=42 CB=0.5556 elapsed=1953s
+[156/225] HUST train_only   Env-RF      s=1042 CB=0.6609 elapsed=1954s
+[157/225] HUST train_only   Env-XGBoost s=1042 CB=0.6776 elapsed=1957s
+[158/225] HUST train_only   1D-CNN      s=1042 CB=0.5556 elapsed=1960s
+[159/225] HUST train_only   WDCNN       s=1042 CB=0.4861 elapsed=1962s
+[160/225] HUST train_only   ResNet-1D   s=1042 CB=0.5556 elapsed=1970s
+[161/225] HUST train_only   Env-RF      s=2042 CB=0.3028 elapsed=1971s
+[162/225] HUST train_only   Env-XGBoost s=2042 CB=0.3343 elapsed=1973s
+[163/225] HUST train_only   1D-CNN      s=2042 CB=0.5359 elapsed=1977s
+[164/225] HUST train_only   WDCNN       s=2042 CB=0.4746 elapsed=1981s
+[165/225] HUST train_only   ResNet-1D   s=2042 CB=0.3590 elapsed=1996s
+[166/225] HUST train_only   Env-RF      s=3042 CB=0.5533 elapsed=1998s
+[167/225] HUST train_only   Env-XGBoost s=3042 CB=0.5487 elapsed=2001s
+[168/225] HUST train_only   1D-CNN      s=3042 CB=0.5556 elapsed=2004s
+[169/225] HUST train_only   WDCNN       s=3042 CB=0.3716 elapsed=2006s
+[170/225] HUST train_only   ResNet-1D   s=3042 CB=0.4902 elapsed=2015s
+[171/225] HUST train_only   Env-RF      s=4042 CB=0.5318 elapsed=2016s
+[172/225] HUST train_only   Env-XGBoost s=4042 CB=0.5332 elapsed=2019s
+[173/225] HUST train_only   1D-CNN      s=4042 CB=0.5401 elapsed=2021s
+[174/225] HUST train_only   WDCNN       s=4042 CB=0.5406 elapsed=2024s
+[175/225] HUST train_only   ResNet-1D   s=4042 CB=0.5331 elapsed=2031s
+[176/225] HUST global_leaky Env-RF      s=42 CB=0.2383 elapsed=2032s
+[177/225] HUST global_leaky Env-XGBoost s=42 CB=0.4736 elapsed=2036s
+[178/225] HUST global_leaky 1D-CNN      s=42 CB=0.1667 elapsed=2039s
+[179/225] HUST global_leaky WDCNN       s=42 CB=0.5556 elapsed=2041s
+[180/225] HUST global_leaky ResNet-1D   s=42 CB=0.5556 elapsed=2049s
+[181/225] HUST global_leaky Env-RF      s=1042 CB=0.6609 elapsed=2050s
+[182/225] HUST global_leaky Env-XGBoost s=1042 CB=0.6776 elapsed=2054s
+[183/225] HUST global_leaky 1D-CNN      s=1042 CB=0.5556 elapsed=2056s
+[184/225] HUST global_leaky WDCNN       s=1042 CB=0.2315 elapsed=2059s
+[185/225] HUST global_leaky ResNet-1D   s=1042 CB=0.5411 elapsed=2067s
+[186/225] HUST global_leaky Env-RF      s=2042 CB=0.3028 elapsed=2068s
+[187/225] HUST global_leaky Env-XGBoost s=2042 CB=0.3343 elapsed=2070s
+[188/225] HUST global_leaky 1D-CNN      s=2042 CB=0.5393 elapsed=2074s
+[189/225] HUST global_leaky WDCNN       s=2042 CB=0.3034 elapsed=2077s
+[190/225] HUST global_leaky ResNet-1D   s=2042 CB=0.4384 elapsed=2091s
+[191/225] HUST global_leaky Env-RF      s=3042 CB=0.5533 elapsed=2093s
+[192/225] HUST global_leaky Env-XGBoost s=3042 CB=0.5487 elapsed=2096s
+[193/225] HUST global_leaky 1D-CNN      s=3042 CB=0.5556 elapsed=2099s
+[194/225] HUST global_leaky WDCNN       s=3042 CB=0.5223 elapsed=2103s
+[195/225] HUST global_leaky ResNet-1D   s=3042 CB=0.3984 elapsed=2114s
+[196/225] HUST global_leaky Env-RF      s=4042 CB=0.5318 elapsed=2115s
+[197/225] HUST global_leaky Env-XGBoost s=4042 CB=0.5332 elapsed=2118s
+[198/225] HUST global_leaky 1D-CNN      s=4042 CB=0.3619 elapsed=2120s
+[199/225] HUST global_leaky WDCNN       s=4042 CB=0.4582 elapsed=2123s
+[200/225] HUST global_leaky ResNet-1D   s=4042 CB=0.3316 elapsed=2131s
+[201/225] HUST instance     Env-RF      s=42 CB=0.2060 elapsed=2133s
+[202/225] HUST instance     Env-XGBoost s=42 CB=0.5242 elapsed=2140s
+[203/225] HUST instance     1D-CNN      s=42 CB=0.2844 elapsed=2143s
+[204/225] HUST instance     WDCNN       s=42 CB=0.3115 elapsed=2145s
+[205/225] HUST instance     ResNet-1D   s=42 CB=0.1697 elapsed=2153s
+[206/225] HUST instance     Env-RF      s=1042 CB=0.5878 elapsed=2155s
+[207/225] HUST instance     Env-XGBoost s=1042 CB=0.6066 elapsed=2161s
+[208/225] HUST instance     1D-CNN      s=1042 CB=0.5617 elapsed=2164s
+[209/225] HUST instance     WDCNN       s=1042 CB=0.1667 elapsed=2167s
+[210/225] HUST instance     ResNet-1D   s=1042 CB=0.5717 elapsed=2178s
+[211/225] HUST instance     Env-RF      s=2042 CB=0.2227 elapsed=2179s
+[212/225] HUST instance     Env-XGBoost s=2042 CB=0.2635 elapsed=2185s
+[213/225] HUST instance     1D-CNN      s=2042 CB=0.2681 elapsed=2188s
+[214/225] HUST instance     WDCNN       s=2042 CB=0.1962 elapsed=2192s
+[215/225] HUST instance     ResNet-1D   s=2042 CB=0.3947 elapsed=2200s
+[216/225] HUST instance     Env-RF      s=3042 CB=0.5887 elapsed=2201s
+[217/225] HUST instance     Env-XGBoost s=3042 CB=0.8446 elapsed=2208s
+[218/225] HUST instance     1D-CNN      s=3042 CB=0.5556 elapsed=2212s
+[219/225] HUST instance     WDCNN       s=3042 CB=0.5339 elapsed=2214s
+[220/225] HUST instance     ResNet-1D   s=3042 CB=0.8104 elapsed=2224s
+[221/225] HUST instance     Env-RF      s=4042 CB=0.5334 elapsed=2225s
+[222/225] HUST instance     Env-XGBoost s=4042 CB=0.5390 elapsed=2231s
+[223/225] HUST instance     1D-CNN      s=4042 CB=0.5333 elapsed=2234s
+[224/225] HUST instance     WDCNN       s=4042 CB=0.5532 elapsed=2236s
+[225/225] HUST instance     ResNet-1D   s=4042 CB=0.4700 elapsed=2245s
+{
+  "note": "Unperturbed H2 re-run (amendment_002). CIs: paired stratified bearing-cluster bootstrap, B=10000, seeds pooled within bearing.",
+  "point_means_seed_runs": {
+    "A2_CrossBearing": {
+      "1D-CNN": {
+        "global_leaky": 0.4676,
+        "instance": 0.4934,
+        "train_only": 0.4569
+      },
+      "Env-RF": {
+        "global_leaky": 0.5834,
+        "instance": 0.5368,
+        "train_only": 0.5834
+      },
+      "Env-XGBoost": {
+        "global_leaky": 0.5811,
+        "instance": 0.5817,
+        "train_only": 0.5811
+      },
+      "ResNet-1D": {
+        "global_leaky": 0.5016,
+        "instance": 0.5112,
+        "train_only": 0.5274
+      },
+      "WDCNN": {
+        "global_leaky": 0.4411,
+        "instance": 0.5013,
+        "train_only": 0.455
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "1D-CNN": {
+        "global_leaky": 0.4524,
+        "instance": 0.4847,
+        "train_only": 0.4462
+      },
+      "Env-RF": {
+        "global_leaky": 0.5574,
+        "instance": 0.4934,
+        "train_only": 0.5574
+      },
+      "Env-XGBoost": {
+        "global_leaky": 0.5589,
+        "instance": 0.5397,
+        "train_only": 0.5589
+      },
+      "ResNet-1D": {
+        "global_leaky": 0.4609,
+        "instance": 0.461,
+        "train_only": 0.5242
+      },
+      "WDCNN": {
+        "global_leaky": 0.453,
+        "instance": 0.4953,
+        "train_only": 0.4648
+      }
+    }
+  },
+  "cluster_contrasts": {
+    "A2_CrossBearing": {
+      "Env-RF": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0466,
+          "boot_mean": -0.0295,
+          "ci_low": -0.0604,
+          "ci_high": 0.0011
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0005,
+          "boot_mean": 0.0002,
+          "ci_low": -0.0284,
+          "ci_high": 0.0234
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0107,
+          "boot_mean": 0.0068,
+          "ci_low": -0.0122,
+          "ci_high": 0.0245
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0366,
+          "boot_mean": 0.0232,
+          "ci_low": -0.0162,
+          "ci_high": 0.059
+        }
+      },
+      "WDCNN": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0139,
+          "boot_mean": -0.0096,
+          "ci_low": -0.0288,
+          "ci_high": 0.0122
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0462,
+          "boot_mean": 0.0261,
+          "ci_low": -0.0205,
+          "ci_high": 0.0721
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0258,
+          "boot_mean": -0.0163,
+          "ci_low": -0.0449,
+          "ci_high": 0.0147
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0161,
+          "boot_mean": -0.0118,
+          "ci_low": -0.0637,
+          "ci_high": 0.0412
+        }
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "Env-RF": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.064,
+          "boot_mean": -0.0422,
+          "ci_low": -0.0882,
+          "ci_high": 0.0088
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0191,
+          "boot_mean": -0.0132,
+          "ci_low": -0.0463,
+          "ci_high": 0.0233
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0062,
+          "boot_mean": 0.002,
+          "ci_low": -0.0271,
+          "ci_high": 0.0311
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0385,
+          "boot_mean": 0.0214,
+          "ci_low": -0.0155,
+          "ci_high": 0.0602
+        }
+      },
+      "WDCNN": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0118,
+          "boot_mean": -0.0078,
+          "ci_low": -0.0305,
+          "ci_high": 0.0161
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0305,
+          "boot_mean": 0.0189,
+          "ci_low": -0.0306,
+          "ci_high": 0.0659
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0633,
+          "boot_mean": -0.0415,
+          "ci_low": -0.0796,
+          "ci_high": -0.0005
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0631,
+          "boot_mean": -0.0416,
+          "ci_low": -0.0916,
+          "ci_high": 0.0108
+        }
+      }
+    }
+  },
+  "cross_rig_point_means": {
+    "1D-CNN": {
+      "global_leaky": 0.264,
+      "instance": 0.278,
+      "train_only": 0.2597
+    },
+    "Env-RF": {
+      "global_leaky": 0.3696,
+      "instance": 0.2913,
+      "train_only": 0.4135
+    },
+    "Env-XGBoost": {
+      "global_leaky": 0.3724,
+      "instance": 0.3015,
+      "train_only": 0.3727
+    },
+    "ResNet-1D": {
+      "global_leaky": 0.2781,
+      "instance": 0.227,
+      "train_only": 0.3099
+    },
+    "WDCNN": {
+      "global_leaky": 0.2834,
+      "instance": 0.2529,
+      "train_only": 0.3528
+    }
+  }
+}

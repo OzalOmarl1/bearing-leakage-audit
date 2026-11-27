@@ -1,0 +1,8 @@
+[05:38:54] step 1: core 2x2 runs
+[05:41:00] step 1: core 2x2 runs
+[06:02:43] step 1 done (1303s)
+[06:02:43] step 2: red-team audit parts + equal-budget tuning
+[06:34:42] step 2 done (3222s)
+[06:34:42] step 3: unperturbed H2 audit
+[07:11:26] step 3 done (5426s)
+[07:11:26] ALL GPU STEPS DONE

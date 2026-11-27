@@ -1,0 +1,3045 @@
+{
+ "meta": {
+  "B": 10000,
+  "stage1": "target clusters, class-stratified, CWRU healthy = 1 cluster",
+  "stage2": "seeds resampled per source dataset"
+ },
+ "B2_all": {
+  "pairs": [
+   "CWRU->Paderborn",
+   "CWRU->HUST",
+   "Paderborn->CWRU",
+   "Paderborn->HUST",
+   "HUST->CWRU",
+   "HUST->Paderborn"
+  ],
+  "mean_macro_f1": {
+   "A2:Env-RF": {
+    "point": 0.428,
+    "ci95": [
+     0.3589,
+     0.493
+    ],
+    "ci90": [
+     0.369,
+     0.4821
+    ]
+   },
+   "A1:Env-RF": {
+    "point": 0.4674,
+    "ci95": [
+     0.4109,
+     0.5213
+    ],
+    "ci90": [
+     0.4193,
+     0.5109
+    ]
+   },
+   "A2:Env-XGBoost": {
+    "point": 0.4304,
+    "ci95": [
+     0.3798,
+     0.4805
+    ],
+    "ci90": [
+     0.3874,
+     0.4716
+    ]
+   },
+   "A1:Env-XGBoost": {
+    "point": 0.4394,
+    "ci95": [
+     0.3794,
+     0.4949
+    ],
+    "ci90": [
+     0.3885,
+     0.4851
+    ]
+   },
+   "A2:1D-CNN": {
+    "point": 0.2549,
+    "ci95": [
+     0.2121,
+     0.3009
+    ],
+    "ci90": [
+     0.2191,
+     0.2927
+    ]
+   },
+   "A1:1D-CNN": {
+    "point": 0.2678,
+    "ci95": [
+     0.2267,
+     0.3025
+    ],
+    "ci90": [
+     0.2329,
+     0.2968
+    ]
+   },
+   "A2:WDCNN": {
+    "point": 0.3566,
+    "ci95": [
+     0.2994,
+     0.4117
+    ],
+    "ci90": [
+     0.3081,
+     0.4031
+    ]
+   },
+   "A1:WDCNN": {
+    "point": 0.3464,
+    "ci95": [
+     0.2957,
+     0.3924
+    ],
+    "ci90": [
+     0.3035,
+     0.3848
+    ]
+   },
+   "A2:ResNet-1D": {
+    "point": 0.2862,
+    "ci95": [
+     0.2403,
+     0.328
+    ],
+    "ci90": [
+     0.2476,
+     0.3201
+    ]
+   },
+   "A1:ResNet-1D": {
+    "point": 0.2819,
+    "ci95": [
+     0.2261,
+     0.3294
+    ],
+    "ci90": [
+     0.2339,
+     0.3216
+    ]
+   },
+   "FixedHz:Env-RF": {
+    "point": 0.3316,
+    "ci95": [
+     0.2837,
+     0.3838
+    ],
+    "ci90": [
+     0.2908,
+     0.3746
+    ]
+   },
+   "FixedHz:Env-XGBoost": {
+    "point": 0.3547,
+    "ci95": [
+     0.317,
+     0.393
+    ],
+    "ci90": [
+     0.3229,
+     0.3866
+    ]
+   },
+   "Env-MLP": {
+    "point": 0.4394,
+    "ci95": [
+     0.3811,
+     0.4996
+    ],
+    "ci90": [
+     0.3893,
+     0.4893
+    ]
+   },
+   "OT:1D-CNN": {
+    "point": 0.304,
+    "ci95": [
+     0.2485,
+     0.3597
+    ],
+    "ci90": [
+     0.2565,
+     0.3497
+    ]
+   },
+   "OT:WDCNN": {
+    "point": 0.3367,
+    "ci95": [
+     0.277,
+     0.397
+    ],
+    "ci90": [
+     0.2859,
+     0.3861
+    ]
+   },
+   "OT:ResNet-1D": {
+    "point": 0.3125,
+    "ci95": [
+     0.2696,
+     0.3524
+    ],
+    "ci90": [
+     0.276,
+     0.3455
+    ]
+   },
+   "LogRMS-RF": {
+    "point": 0.3795,
+    "ci95": [
+     0.3177,
+     0.4555
+    ],
+    "ci90": [
+     0.3264,
+     0.443
+    ]
+   },
+   "Native:Env-RF": {
+    "point": 0.2388,
+    "ci95": [
+     0.1978,
+     0.2785
+    ],
+    "ci90": [
+     0.2035,
+     0.2716
+    ]
+   },
+   "Native:Env-XGBoost": {
+    "point": 0.2554,
+    "ci95": [
+     0.2113,
+     0.3006
+    ],
+    "ci90": [
+     0.2175,
+     0.2922
+    ]
+   },
+   "Strong:1D-CNN": {
+    "point": 0.2505,
+    "ci95": [
+     0.2079,
+     0.2908
+    ],
+    "ci90": [
+     0.2147,
+     0.2833
+    ]
+   },
+   "StrongAdaBN:1D-CNN": {
+    "point": 0.323,
+    "ci95": [
+     0.2677,
+     0.3727
+    ],
+    "ci90": [
+     0.2763,
+     0.364
+    ]
+   },
+   "Strong:WDCNN": {
+    "point": 0.3397,
+    "ci95": [
+     0.2832,
+     0.3941
+    ],
+    "ci90": [
+     0.2914,
+     0.3843
+    ]
+   },
+   "StrongAdaBN:WDCNN": {
+    "point": 0.3262,
+    "ci95": [
+     0.2809,
+     0.369
+    ],
+    "ci90": [
+     0.288,
+     0.3613
+    ]
+   },
+   "Strong:ResNet-1D": {
+    "point": 0.2764,
+    "ci95": [
+     0.2288,
+     0.3192
+    ],
+    "ci90": [
+     0.2355,
+     0.3118
+    ]
+   },
+   "StrongAdaBN:ResNet-1D": {
+    "point": 0.3641,
+    "ci95": [
+     0.3115,
+     0.4127
+    ],
+    "ci90": [
+     0.3187,
+     0.4046
+    ]
+   },
+   "Strong:FFT-1D-CNN": {
+    "point": 0.3424,
+    "ci95": [
+     0.28,
+     0.4035
+    ],
+    "ci90": [
+     0.2883,
+     0.3932
+    ]
+   },
+   "StrongAdaBN:FFT-1D-CNN": {
+    "point": 0.3413,
+    "ci95": [
+     0.2883,
+     0.3961
+    ],
+    "ci90": [
+     0.2962,
+     0.3854
+    ]
+   }
+  },
+  "contrasts": {
+   "H3_best_deep_minus_best_env": {
+    "point": -0.0739,
+    "ci95": [
+     -0.1631,
+     -0.0034
+    ],
+    "ci90": [
+     -0.1498,
+     -0.0141
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9796
+   },
+   "H3_mean_deep_minus_mean_env": {
+    "point": -0.13,
+    "ci95": [
+     -0.1943,
+     -0.0651
+    ],
+    "ci90": [
+     -0.1836,
+     -0.0749
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 1.0
+   },
+   "best_deep_minus_best_fixedHz_env": {
+    "point": 0.0019,
+    "ci95": [
+     -0.0689,
+     0.0701
+    ],
+    "ci90": [
+     -0.0578,
+     0.0579
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.5004
+   },
+   "Env-MLP_minus_best_env_tree": {
+    "point": 0.009,
+    "ci95": [
+     -0.0542,
+     0.0577
+    ],
+    "ci90": [
+     -0.0438,
+     0.0496
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": true,
+    "p_one_sided_first_greater": 0.4417
+   },
+   "best_order_tracked_deep_minus_best_env": {
+    "point": -0.0937,
+    "ci95": [
+     -0.1657,
+     -0.0217
+    ],
+    "ci90": [
+     -0.1545,
+     -0.0344
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9942
+   },
+   "kinematic_minus_fixedHz_Env-RF": {
+    "point": 0.0964,
+    "ci95": [
+     0.0513,
+     0.1396
+    ],
+    "ci90": [
+     0.058,
+     0.132
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0
+   },
+   "kinematic_minus_fixedHz_Env-XGBoost": {
+    "point": 0.0757,
+    "ci95": [
+     0.0337,
+     0.119
+    ],
+    "ci90": [
+     0.0396,
+     0.1117
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0
+   },
+   "best_deep_minus_logRMS": {
+    "point": -0.0229,
+    "ci95": [
+     -0.1013,
+     0.039
+    ],
+    "ci90": [
+     -0.0892,
+     0.0283
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.7723
+   },
+   "best_native_band_env_minus_best_env": {
+    "point": -0.175,
+    "ci95": [
+     -0.2415,
+     -0.1231
+    ],
+    "ci90": [
+     -0.2314,
+     -0.132
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 1.0
+   },
+   "best_strong_adabn_deep_minus_best_env": {
+    "point": -0.0663,
+    "ci95": [
+     -0.1353,
+     -0.0022
+    ],
+    "ci90": [
+     -0.125,
+     -0.0121
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9784
+   },
+   "best_strong_adabn_deep_minus_best_core_deep": {
+    "point": 0.0076,
+    "ci95": [
+     -0.0516,
+     0.0798
+    ],
+    "ci90": [
+     -0.0419,
+     0.0693
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.3577
+   },
+   "Delta_leak_B2_Env-RF": {
+    "point": 0.0394,
+    "ci95": [
+     -0.0165,
+     0.0969
+    ],
+    "ci90": [
+     -0.0074,
+     0.0882
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0829
+   },
+   "Delta_leak_B2_Env-XGBoost": {
+    "point": 0.009,
+    "ci95": [
+     -0.0418,
+     0.0595
+    ],
+    "ci90": [
+     -0.034,
+     0.0501
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.3863
+   },
+   "Delta_leak_B2_1D-CNN": {
+    "point": 0.0129,
+    "ci95": [
+     -0.0442,
+     0.0633
+    ],
+    "ci90": [
+     -0.035,
+     0.0555
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.3352
+   },
+   "Delta_leak_B2_WDCNN": {
+    "point": -0.0102,
+    "ci95": [
+     -0.0628,
+     0.0433
+    ],
+    "ci90": [
+     -0.055,
+     0.0337
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.6721
+   },
+   "Delta_leak_B2_ResNet-1D": {
+    "point": -0.0043,
+    "ci95": [
+     -0.0554,
+     0.0407
+    ],
+    "ci90": [
+     -0.0464,
+     0.0336
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": true,
+    "p_one_sided_first_greater": 0.5853
+   }
+  }
+ },
+ "B2_noCWRUtarget": {
+  "pairs": [
+   "CWRU->Paderborn",
+   "CWRU->HUST",
+   "Paderborn->HUST",
+   "HUST->Paderborn"
+  ],
+  "mean_macro_f1": {
+   "A2:Env-RF": {
+    "point": 0.3706,
+    "ci95": [
+     0.2918,
+     0.4391
+    ],
+    "ci90": [
+     0.3033,
+     0.4273
+    ]
+   },
+   "A1:Env-RF": {
+    "point": 0.4121,
+    "ci95": [
+     0.3344,
+     0.4799
+    ],
+    "ci90": [
+     0.3463,
+     0.4677
+    ]
+   },
+   "A2:Env-XGBoost": {
+    "point": 0.4011,
+    "ci95": [
+     0.3348,
+     0.4611
+    ],
+    "ci90": [
+     0.3449,
+     0.4502
+    ]
+   },
+   "A1:Env-XGBoost": {
+    "point": 0.4199,
+    "ci95": [
+     0.3408,
+     0.4895
+    ],
+    "ci90": [
+     0.3525,
+     0.4783
+    ]
+   },
+   "A2:1D-CNN": {
+    "point": 0.2749,
+    "ci95": [
+     0.2348,
+     0.3134
+    ],
+    "ci90": [
+     0.2409,
+     0.3069
+    ]
+   },
+   "A1:1D-CNN": {
+    "point": 0.315,
+    "ci95": [
+     0.2642,
+     0.3612
+    ],
+    "ci90": [
+     0.272,
+     0.3533
+    ]
+   },
+   "A2:WDCNN": {
+    "point": 0.3934,
+    "ci95": [
+     0.3252,
+     0.4575
+    ],
+    "ci90": [
+     0.3358,
+     0.4466
+    ]
+   },
+   "A1:WDCNN": {
+    "point": 0.3744,
+    "ci95": [
+     0.3154,
+     0.4238
+    ],
+    "ci90": [
+     0.3242,
+     0.4159
+    ]
+   },
+   "A2:ResNet-1D": {
+    "point": 0.3041,
+    "ci95": [
+     0.2471,
+     0.3513
+    ],
+    "ci90": [
+     0.2562,
+     0.3426
+    ]
+   },
+   "A1:ResNet-1D": {
+    "point": 0.3169,
+    "ci95": [
+     0.2449,
+     0.3762
+    ],
+    "ci90": [
+     0.2542,
+     0.3668
+    ]
+   },
+   "FixedHz:Env-RF": {
+    "point": 0.3207,
+    "ci95": [
+     0.2681,
+     0.373
+    ],
+    "ci90": [
+     0.2759,
+     0.3631
+    ]
+   },
+   "FixedHz:Env-XGBoost": {
+    "point": 0.3481,
+    "ci95": [
+     0.3015,
+     0.3938
+    ],
+    "ci90": [
+     0.3086,
+     0.3863
+    ]
+   },
+   "Env-MLP": {
+    "point": 0.4261,
+    "ci95": [
+     0.355,
+     0.4962
+    ],
+    "ci90": [
+     0.3655,
+     0.4831
+    ]
+   },
+   "OT:1D-CNN": {
+    "point": 0.3183,
+    "ci95": [
+     0.254,
+     0.373
+    ],
+    "ci90": [
+     0.265,
+     0.3641
+    ]
+   },
+   "OT:WDCNN": {
+    "point": 0.3873,
+    "ci95": [
+     0.3169,
+     0.4549
+    ],
+    "ci90": [
+     0.3267,
+     0.444
+    ]
+   },
+   "OT:ResNet-1D": {
+    "point": 0.32,
+    "ci95": [
+     0.2712,
+     0.3634
+    ],
+    "ci90": [
+     0.2782,
+     0.3555
+    ]
+   },
+   "LogRMS-RF": {
+    "point": 0.3429,
+    "ci95": [
+     0.2711,
+     0.4141
+    ],
+    "ci90": [
+     0.2816,
+     0.4005
+    ]
+   },
+   "Native:Env-RF": {
+    "point": 0.2474,
+    "ci95": [
+     0.1993,
+     0.2937
+    ],
+    "ci90": [
+     0.2065,
+     0.2862
+    ]
+   },
+   "Native:Env-XGBoost": {
+    "point": 0.2395,
+    "ci95": [
+     0.1841,
+     0.2958
+    ],
+    "ci90": [
+     0.192,
+     0.2848
+    ]
+   },
+   "Strong:1D-CNN": {
+    "point": 0.283,
+    "ci95": [
+     0.2272,
+     0.3397
+    ],
+    "ci90": [
+     0.2354,
+     0.3298
+    ]
+   },
+   "StrongAdaBN:1D-CNN": {
+    "point": 0.3254,
+    "ci95": [
+     0.2649,
+     0.3814
+    ],
+    "ci90": [
+     0.2742,
+     0.3716
+    ]
+   },
+   "Strong:WDCNN": {
+    "point": 0.3693,
+    "ci95": [
+     0.3065,
+     0.4269
+    ],
+    "ci90": [
+     0.3157,
+     0.4166
+    ]
+   },
+   "StrongAdaBN:WDCNN": {
+    "point": 0.3521,
+    "ci95": [
+     0.2968,
+     0.4056
+    ],
+    "ci90": [
+     0.3045,
+     0.3966
+    ]
+   },
+   "Strong:ResNet-1D": {
+    "point": 0.2992,
+    "ci95": [
+     0.2395,
+     0.3519
+    ],
+    "ci90": [
+     0.2492,
+     0.3429
+    ]
+   },
+   "StrongAdaBN:ResNet-1D": {
+    "point": 0.3927,
+    "ci95": [
+     0.3294,
+     0.4542
+    ],
+    "ci90": [
+     0.3388,
+     0.444
+    ]
+   },
+   "Strong:FFT-1D-CNN": {
+    "point": 0.3446,
+    "ci95": [
+     0.2751,
+     0.4072
+    ],
+    "ci90": [
+     0.286,
+     0.396
+    ]
+   },
+   "StrongAdaBN:FFT-1D-CNN": {
+    "point": 0.3475,
+    "ci95": [
+     0.2866,
+     0.4021
+    ],
+    "ci90": [
+     0.2949,
+     0.3924
+    ]
+   }
+  },
+  "contrasts": {
+   "H3_best_deep_minus_best_env": {
+    "point": -0.0076,
+    "ci95": [
+     -0.0998,
+     0.0812
+    ],
+    "ci90": [
+     -0.0843,
+     0.0677
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.5655
+   },
+   "H3_mean_deep_minus_mean_env": {
+    "point": -0.0617,
+    "ci95": [
+     -0.132,
+     0.015
+    ],
+    "ci90": [
+     -0.1207,
+     0.0042
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9391
+   },
+   "best_deep_minus_best_fixedHz_env": {
+    "point": 0.0453,
+    "ci95": [
+     -0.034,
+     0.1181
+    ],
+    "ci90": [
+     -0.0216,
+     0.1067
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.1406
+   },
+   "Env-MLP_minus_best_env_tree": {
+    "point": 0.0251,
+    "ci95": [
+     -0.0267,
+     0.0743
+    ],
+    "ci90": [
+     -0.0177,
+     0.0656
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.1719
+   },
+   "best_order_tracked_deep_minus_best_env": {
+    "point": -0.0138,
+    "ci95": [
+     -0.0977,
+     0.071
+    ],
+    "ci90": [
+     -0.0853,
+     0.0579
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.6289
+   },
+   "kinematic_minus_fixedHz_Env-RF": {
+    "point": 0.0499,
+    "ci95": [
+     0.0038,
+     0.0862
+    ],
+    "ci90": [
+     0.0106,
+     0.0796
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0184
+   },
+   "kinematic_minus_fixedHz_Env-XGBoost": {
+    "point": 0.0529,
+    "ci95": [
+     0.0073,
+     0.096
+    ],
+    "ci90": [
+     0.0134,
+     0.0875
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0105
+   },
+   "best_deep_minus_logRMS": {
+    "point": 0.0506,
+    "ci95": [
+     -0.0147,
+     0.1204
+    ],
+    "ci90": [
+     -0.0044,
+     0.1092
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0646
+   },
+   "best_native_band_env_minus_best_env": {
+    "point": -0.1537,
+    "ci95": [
+     -0.2263,
+     -0.0781
+    ],
+    "ci90": [
+     -0.2126,
+     -0.089
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 1.0
+   },
+   "best_strong_adabn_deep_minus_best_env": {
+    "point": -0.0084,
+    "ci95": [
+     -0.0875,
+     0.0756
+    ],
+    "ci90": [
+     -0.074,
+     0.0632
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.5432
+   },
+   "best_strong_adabn_deep_minus_best_core_deep": {
+    "point": -0.0008,
+    "ci95": [
+     -0.0635,
+     0.0724
+    ],
+    "ci90": [
+     -0.0526,
+     0.061
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.474
+   },
+   "Delta_leak_B2_Env-RF": {
+    "point": 0.0415,
+    "ci95": [
+     -0.0109,
+     0.093
+    ],
+    "ci90": [
+     -0.002,
+     0.0848
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0573
+   },
+   "Delta_leak_B2_Env-XGBoost": {
+    "point": 0.0188,
+    "ci95": [
+     -0.0395,
+     0.0761
+    ],
+    "ci90": [
+     -0.0303,
+     0.067
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.2755
+   },
+   "Delta_leak_B2_1D-CNN": {
+    "point": 0.0401,
+    "ci95": [
+     -0.0161,
+     0.0931
+    ],
+    "ci90": [
+     -0.0062,
+     0.0842
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0787
+   },
+   "Delta_leak_B2_WDCNN": {
+    "point": -0.019,
+    "ci95": [
+     -0.0769,
+     0.0334
+    ],
+    "ci90": [
+     -0.0671,
+     0.0251
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.7672
+   },
+   "Delta_leak_B2_ResNet-1D": {
+    "point": 0.0127,
+    "ci95": [
+     -0.048,
+     0.0684
+    ],
+    "ci90": [
+     -0.0372,
+     0.0594
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.3413
+   }
+  }
+ },
+ "B2_cwru48k": {
+  "pairs": [
+   "CWRU->Paderborn",
+   "CWRU->HUST",
+   "Paderborn->CWRU",
+   "Paderborn->HUST",
+   "HUST->CWRU",
+   "HUST->Paderborn"
+  ],
+  "mean_macro_f1": {
+   "A2:Env-RF": {
+    "point": 0.437,
+    "ci95": [
+     0.3667,
+     0.4995
+    ],
+    "ci90": [
+     0.3766,
+     0.4886
+    ]
+   },
+   "A1:Env-RF": {
+    "point": 0.4807,
+    "ci95": [
+     0.4231,
+     0.5318
+    ],
+    "ci90": [
+     0.4319,
+     0.5226
+    ]
+   },
+   "A2:Env-XGBoost": {
+    "point": 0.4431,
+    "ci95": [
+     0.3913,
+     0.4929
+    ],
+    "ci90": [
+     0.399,
+     0.4834
+    ]
+   },
+   "A1:Env-XGBoost": {
+    "point": 0.4579,
+    "ci95": [
+     0.4022,
+     0.5098
+    ],
+    "ci90": [
+     0.4097,
+     0.5004
+    ]
+   },
+   "A2:1D-CNN": {
+    "point": 0.2459,
+    "ci95": [
+     0.2019,
+     0.2921
+    ],
+    "ci90": [
+     0.208,
+     0.2844
+    ]
+   },
+   "A1:1D-CNN": {
+    "point": 0.2523,
+    "ci95": [
+     0.2114,
+     0.2867
+    ],
+    "ci90": [
+     0.2171,
+     0.2814
+    ]
+   },
+   "A2:WDCNN": {
+    "point": 0.3515,
+    "ci95": [
+     0.2971,
+     0.4051
+    ],
+    "ci90": [
+     0.305,
+     0.3955
+    ]
+   },
+   "A1:WDCNN": {
+    "point": 0.3319,
+    "ci95": [
+     0.2839,
+     0.3763
+    ],
+    "ci90": [
+     0.2913,
+     0.3684
+    ]
+   },
+   "A2:ResNet-1D": {
+    "point": 0.2755,
+    "ci95": [
+     0.2271,
+     0.3177
+    ],
+    "ci90": [
+     0.2349,
+     0.3103
+    ]
+   },
+   "A1:ResNet-1D": {
+    "point": 0.2565,
+    "ci95": [
+     0.2009,
+     0.3054
+    ],
+    "ci90": [
+     0.2096,
+     0.2967
+    ]
+   },
+   "FixedHz:Env-RF": {
+    "point": 0.3339,
+    "ci95": [
+     0.2823,
+     0.3894
+    ],
+    "ci90": [
+     0.2895,
+     0.3791
+    ]
+   },
+   "FixedHz:Env-XGBoost": {
+    "point": 0.3606,
+    "ci95": [
+     0.3215,
+     0.4018
+    ],
+    "ci90": [
+     0.3278,
+     0.3951
+    ]
+   },
+   "Env-MLP": {
+    "point": 0.4504,
+    "ci95": [
+     0.3852,
+     0.5121
+    ],
+    "ci90": [
+     0.3956,
+     0.5001
+    ]
+   },
+   "OT:1D-CNN": {
+    "point": 0.3103,
+    "ci95": [
+     0.2547,
+     0.3646
+    ],
+    "ci90": [
+     0.2632,
+     0.3548
+    ]
+   },
+   "OT:WDCNN": {
+    "point": 0.3487,
+    "ci95": [
+     0.2868,
+     0.4117
+    ],
+    "ci90": [
+     0.2961,
+     0.4004
+    ]
+   },
+   "OT:ResNet-1D": {
+    "point": 0.3336,
+    "ci95": [
+     0.2849,
+     0.3799
+    ],
+    "ci90": [
+     0.2923,
+     0.3715
+    ]
+   },
+   "LogRMS-RF": {
+    "point": 0.4016,
+    "ci95": [
+     0.344,
+     0.4611
+    ],
+    "ci90": [
+     0.352,
+     0.4501
+    ]
+   },
+   "Native:Env-RF": {
+    "point": 0.2517,
+    "ci95": [
+     0.2056,
+     0.2963
+    ],
+    "ci90": [
+     0.2121,
+     0.2883
+    ]
+   },
+   "Native:Env-XGBoost": {
+    "point": 0.2688,
+    "ci95": [
+     0.2193,
+     0.3193
+    ],
+    "ci90": [
+     0.2262,
+     0.3097
+    ]
+   },
+   "Strong:1D-CNN": {
+    "point": 0.2477,
+    "ci95": [
+     0.2082,
+     0.2851
+    ],
+    "ci90": [
+     0.2137,
+     0.2781
+    ]
+   },
+   "StrongAdaBN:1D-CNN": {
+    "point": 0.3347,
+    "ci95": [
+     0.2761,
+     0.3845
+    ],
+    "ci90": [
+     0.2851,
+     0.3756
+    ]
+   },
+   "Strong:WDCNN": {
+    "point": 0.3342,
+    "ci95": [
+     0.2781,
+     0.3873
+    ],
+    "ci90": [
+     0.2863,
+     0.3785
+    ]
+   },
+   "StrongAdaBN:WDCNN": {
+    "point": 0.3295,
+    "ci95": [
+     0.2834,
+     0.3714
+    ],
+    "ci90": [
+     0.2899,
+     0.3642
+    ]
+   },
+   "Strong:ResNet-1D": {
+    "point": 0.2808,
+    "ci95": [
+     0.2322,
+     0.3262
+    ],
+    "ci90": [
+     0.2393,
+     0.3175
+    ]
+   },
+   "StrongAdaBN:ResNet-1D": {
+    "point": 0.3698,
+    "ci95": [
+     0.3103,
+     0.4243
+    ],
+    "ci90": [
+     0.3195,
+     0.4138
+    ]
+   },
+   "Strong:FFT-1D-CNN": {
+    "point": 0.3466,
+    "ci95": [
+     0.2838,
+     0.4066
+    ],
+    "ci90": [
+     0.2933,
+     0.3968
+    ]
+   },
+   "StrongAdaBN:FFT-1D-CNN": {
+    "point": 0.3433,
+    "ci95": [
+     0.2895,
+     0.3984
+    ],
+    "ci90": [
+     0.2979,
+     0.3884
+    ]
+   }
+  },
+  "contrasts": {
+   "H3_best_deep_minus_best_env": {
+    "point": -0.0916,
+    "ci95": [
+     -0.1773,
+     -0.0192
+    ],
+    "ci90": [
+     -0.1627,
+     -0.0317
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9943
+   },
+   "H3_mean_deep_minus_mean_env": {
+    "point": -0.1491,
+    "ci95": [
+     -0.2112,
+     -0.0837
+    ],
+    "ci90": [
+     -0.2013,
+     -0.0928
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 1.0
+   },
+   "best_deep_minus_best_fixedHz_env": {
+    "point": -0.0091,
+    "ci95": [
+     -0.0797,
+     0.0568
+    ],
+    "ci90": [
+     -0.0687,
+     0.0462
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.6248
+   },
+   "Env-MLP_minus_best_env_tree": {
+    "point": 0.0072,
+    "ci95": [
+     -0.0571,
+     0.0615
+    ],
+    "ci90": [
+     -0.0483,
+     0.0517
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.4797
+   },
+   "best_order_tracked_deep_minus_best_env": {
+    "point": -0.0944,
+    "ci95": [
+     -0.1596,
+     -0.0221
+    ],
+    "ci90": [
+     -0.1483,
+     -0.0339
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9937
+   },
+   "kinematic_minus_fixedHz_Env-RF": {
+    "point": 0.1031,
+    "ci95": [
+     0.0548,
+     0.1503
+    ],
+    "ci90": [
+     0.0613,
+     0.1402
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0
+   },
+   "kinematic_minus_fixedHz_Env-XGBoost": {
+    "point": 0.0825,
+    "ci95": [
+     0.0377,
+     0.1287
+    ],
+    "ci90": [
+     0.0437,
+     0.1199
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0
+   },
+   "best_deep_minus_logRMS": {
+    "point": -0.05,
+    "ci95": [
+     -0.1103,
+     0.0064
+    ],
+    "ci90": [
+     -0.1,
+     -0.0017
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9569
+   },
+   "best_native_band_env_minus_best_env": {
+    "point": -0.1743,
+    "ci95": [
+     -0.2463,
+     -0.1157
+    ],
+    "ci90": [
+     -0.2339,
+     -0.1255
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 1.0
+   },
+   "best_strong_adabn_deep_minus_best_env": {
+    "point": -0.0733,
+    "ci95": [
+     -0.1382,
+     -0.0058
+    ],
+    "ci90": [
+     -0.1272,
+     -0.016
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.9829
+   },
+   "best_strong_adabn_deep_minus_best_core_deep": {
+    "point": 0.0183,
+    "ci95": [
+     -0.0453,
+     0.0958
+    ],
+    "ci90": [
+     -0.0337,
+     0.0833
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.2588
+   },
+   "Delta_leak_B2_Env-RF": {
+    "point": 0.0437,
+    "ci95": [
+     -0.0106,
+     0.1018
+    ],
+    "ci90": [
+     -0.0029,
+     0.0919
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.0614
+   },
+   "Delta_leak_B2_Env-XGBoost": {
+    "point": 0.0148,
+    "ci95": [
+     -0.0337,
+     0.0635
+    ],
+    "ci90": [
+     -0.0264,
+     0.0551
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.2926
+   },
+   "Delta_leak_B2_1D-CNN": {
+    "point": 0.0064,
+    "ci95": [
+     -0.0508,
+     0.0582
+    ],
+    "ci90": [
+     -0.0419,
+     0.0492
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": true,
+    "p_one_sided_first_greater": 0.4312
+   },
+   "Delta_leak_B2_WDCNN": {
+    "point": -0.0196,
+    "ci95": [
+     -0.0667,
+     0.0297
+    ],
+    "ci90": [
+     -0.0602,
+     0.0205
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.8006
+   },
+   "Delta_leak_B2_ResNet-1D": {
+    "point": -0.019,
+    "ci95": [
+     -0.0704,
+     0.0271
+    ],
+    "ci90": [
+     -0.0614,
+     0.0195
+    ],
+    "equivalent_within_0.03": false,
+    "equivalent_within_0.05": false,
+    "p_one_sided_first_greater": 0.801
+   }
+  }
+ },
+ "H1_bearing_level": {
+  "Env-RF": {
+   "n_units": 44,
+   "mean_delta_acc": 0.2766,
+   "ci95": [
+    0.1787,
+    0.3792
+   ],
+   "n_positive": 30,
+   "wilcoxon_p": 1.146853430273774e-06,
+   "units": [
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.5209
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_014_@6",
+     "acc_A1": 0.9933,
+     "acc_A2_rotation": 0.0403
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.8159
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_028_@6",
+     "acc_A1": 0.794,
+     "acc_A2_rotation": 0.1646
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_N",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9928
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_014_@6",
+     "acc_A1": 0.9063,
+     "acc_A2_rotation": 0.0105
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9499
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K001",
+     "acc_A1": 0.997,
+     "acc_A2_rotation": 0.9956
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K002",
+     "acc_A1": 0.9165,
+     "acc_A2_rotation": 0.7714
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K003",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.9989
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K004",
+     "acc_A1": 0.9689,
+     "acc_A2_rotation": 0.9545
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K005",
+     "acc_A1": 0.583,
+     "acc_A2_rotation": 0.0982
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K006",
+     "acc_A1": 0.9957,
+     "acc_A2_rotation": 0.9978
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA04",
+     "acc_A1": 0.9121,
+     "acc_A2_rotation": 0.7661
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA15",
+     "acc_A1": 0.5801,
+     "acc_A2_rotation": 0.2744
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA16",
+     "acc_A1": 0.9742,
+     "acc_A2_rotation": 0.8848
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA22",
+     "acc_A1": 0.8979,
+     "acc_A2_rotation": 0.042
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA30",
+     "acc_A1": 0.4383,
+     "acc_A2_rotation": 0.3767
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI04",
+     "acc_A1": 0.9558,
+     "acc_A2_rotation": 0.9369
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI14",
+     "acc_A1": 0.7204,
+     "acc_A2_rotation": 0.5083
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI16",
+     "acc_A1": 0.86,
+     "acc_A2_rotation": 0.7064
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI17",
+     "acc_A1": 0.939,
+     "acc_A2_rotation": 0.9392
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI18",
+     "acc_A1": 0.9743,
+     "acc_A2_rotation": 0.9779
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI21",
+     "acc_A1": 0.7957,
+     "acc_A2_rotation": 0.4612
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0778
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0667
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6207",
+     "acc_A1": 0.8392,
+     "acc_A2_rotation": 0.0056
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.7389
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6204",
+     "acc_A1": 0.9929,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1056
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6206",
+     "acc_A1": 0.9926,
+     "acc_A2_rotation": 0.9167
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6208",
+     "acc_A1": 0.9764,
+     "acc_A2_rotation": 0.8056
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6204",
+     "acc_A1": 0.9823,
+     "acc_A2_rotation": 0.15
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6206",
+     "acc_A1": 0.9237,
+     "acc_A2_rotation": 0.4
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6208",
+     "acc_A1": 0.7185,
+     "acc_A2_rotation": 0.0056
+    }
+   ],
+   "wilcoxon_p_holm": 1.694188356169908e-06
+  },
+  "Env-XGBoost": {
+   "n_units": 44,
+   "mean_delta_acc": 0.268,
+   "ci95": [
+    0.1729,
+    0.3692
+   ],
+   "n_positive": 33,
+   "wilcoxon_p": 5.388790737562247e-07,
+   "units": [
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1098
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_014_@6",
+     "acc_A1": 0.9933,
+     "acc_A2_rotation": 0.1601
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2992
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_028_@6",
+     "acc_A1": 0.8995,
+     "acc_A2_rotation": 0.1125
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_N",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9832
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_014_@6",
+     "acc_A1": 0.9284,
+     "acc_A2_rotation": 0.0146
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.977
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K001",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9934
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K002",
+     "acc_A1": 0.937,
+     "acc_A2_rotation": 0.7092
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K003",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K004",
+     "acc_A1": 0.9704,
+     "acc_A2_rotation": 0.9545
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K005",
+     "acc_A1": 0.6743,
+     "acc_A2_rotation": 0.0762
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K006",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9989
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA04",
+     "acc_A1": 0.9652,
+     "acc_A2_rotation": 0.7295
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA15",
+     "acc_A1": 0.6489,
+     "acc_A2_rotation": 0.2856
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA16",
+     "acc_A1": 0.9886,
+     "acc_A2_rotation": 0.8261
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA22",
+     "acc_A1": 0.9204,
+     "acc_A2_rotation": 0.068
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA30",
+     "acc_A1": 0.6281,
+     "acc_A2_rotation": 0.4867
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI04",
+     "acc_A1": 0.9516,
+     "acc_A2_rotation": 0.9136
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI14",
+     "acc_A1": 0.7811,
+     "acc_A2_rotation": 0.4684
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI16",
+     "acc_A1": 0.8889,
+     "acc_A2_rotation": 0.6901
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI17",
+     "acc_A1": 0.9521,
+     "acc_A2_rotation": 0.9392
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI18",
+     "acc_A1": 0.9814,
+     "acc_A2_rotation": 0.9491
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI21",
+     "acc_A1": 0.7622,
+     "acc_A2_rotation": 0.3891
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.95
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9111
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6207",
+     "acc_A1": 0.9021,
+     "acc_A2_rotation": 0.0167
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6204",
+     "acc_A1": 0.9929,
+     "acc_A2_rotation": 0.9833
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.65
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9278
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6208",
+     "acc_A1": 0.9685,
+     "acc_A2_rotation": 0.7667
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0333
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6206",
+     "acc_A1": 0.9084,
+     "acc_A2_rotation": 0.3222
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6208",
+     "acc_A1": 0.8519,
+     "acc_A2_rotation": 0.0056
+    }
+   ],
+   "wilcoxon_p_holm": 1.694188356169908e-06
+  },
+  "1D-CNN": {
+   "n_units": 44,
+   "mean_delta_acc": 0.5281,
+   "ci95": [
+    0.3973,
+    0.6569
+   ],
+   "n_positive": 33,
+   "wilcoxon_p": 4.23547089042477e-07,
+   "units": [
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.6475
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_014_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1083
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_028_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_N",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_014_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.904
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K001",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9635
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K002",
+     "acc_A1": 0.9941,
+     "acc_A2_rotation": 0.4972
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K003",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K004",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K005",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.4095
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K006",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA04",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9989
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA15",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2178
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA16",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9767
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA22",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA30",
+     "acc_A1": 0.983,
+     "acc_A2_rotation": 0.0044
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI04",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0753
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI14",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2403
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI16",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.961
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI17",
+     "acc_A1": 0.9971,
+     "acc_A2_rotation": 0.2398
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI18",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.844
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI21",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0944
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9944
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.3389
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2167
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    }
+   ],
+   "wilcoxon_p_holm": 1.694188356169908e-06
+  },
+  "WDCNN": {
+   "n_units": 44,
+   "mean_delta_acc": 0.5124,
+   "ci95": [
+    0.3836,
+    0.6385
+   ],
+   "n_positive": 37,
+   "wilcoxon_p": 8.374286390078521e-08,
+   "units": [
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_007_@6",
+     "acc_A1": 0.9974,
+     "acc_A2_rotation": 0.773
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_014_@6",
+     "acc_A1": 0.9966,
+     "acc_A2_rotation": 0.0276
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_021_@6",
+     "acc_A1": 0.9943,
+     "acc_A2_rotation": 0.0628
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_028_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0458
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_N",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@12",
+     "acc_A1": 0.9968,
+     "acc_A2_rotation": 0.0156
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2094
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.4979
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_014_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@12",
+     "acc_A1": 0.997,
+     "acc_A2_rotation": 0.9244
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@3",
+     "acc_A1": 0.9971,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9061
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K001",
+     "acc_A1": 0.997,
+     "acc_A2_rotation": 0.8439
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K002",
+     "acc_A1": 0.9898,
+     "acc_A2_rotation": 0.0411
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K003",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.9989
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K004",
+     "acc_A1": 0.997,
+     "acc_A2_rotation": 0.9168
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K005",
+     "acc_A1": 0.9833,
+     "acc_A2_rotation": 0.0188
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K006",
+     "acc_A1": 0.9986,
+     "acc_A2_rotation": 0.9867
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA04",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9468
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA15",
+     "acc_A1": 0.9958,
+     "acc_A2_rotation": 0.2011
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA16",
+     "acc_A1": 0.9986,
+     "acc_A2_rotation": 0.9878
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA22",
+     "acc_A1": 0.9745,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA30",
+     "acc_A1": 0.9198,
+     "acc_A2_rotation": 0.0722
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI04",
+     "acc_A1": 0.9801,
+     "acc_A2_rotation": 0.4097
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI14",
+     "acc_A1": 0.9896,
+     "acc_A2_rotation": 0.0033
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI16",
+     "acc_A1": 0.9939,
+     "acc_A2_rotation": 0.8917
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI17",
+     "acc_A1": 0.9913,
+     "acc_A2_rotation": 0.6022
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI18",
+     "acc_A1": 0.9971,
+     "acc_A2_rotation": 0.8827
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI21",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.2328
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6204",
+     "acc_A1": 0.9919,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9944
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6207",
+     "acc_A1": 0.965,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0111
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6204",
+     "acc_A1": 0.9929,
+     "acc_A2_rotation": 0.1278
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6208",
+     "acc_A1": 0.9764,
+     "acc_A2_rotation": 0.6222
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6206",
+     "acc_A1": 0.9847,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6208",
+     "acc_A1": 0.9852,
+     "acc_A2_rotation": 0.8778
+    }
+   ],
+   "wilcoxon_p_holm": 4.1871431950392607e-07
+  },
+  "ResNet-1D": {
+   "n_units": 44,
+   "mean_delta_acc": 0.5007,
+   "ci95": [
+    0.3821,
+    0.6189
+   ],
+   "n_positive": 32,
+   "wilcoxon_p": 5.173788285166137e-07,
+   "units": [
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.5
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_014_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0012
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_IR_028_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.5
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_N",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9447
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.5178
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1715
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_007_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1967
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_014_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1213
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@12",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.9978
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@3",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.4067
+    },
+    {
+     "dataset": "CWRU",
+     "unit": "CWRU_OR_021_@6",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.3111
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K001",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.4673
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K002",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.0189
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K003",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K004",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K005",
+     "acc_A1": 0.997,
+     "acc_A2_rotation": 0.2494
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_K006",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA04",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.7239
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA15",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.2478
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA16",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.7774
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA22",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0011
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KA30",
+     "acc_A1": 0.9907,
+     "acc_A2_rotation": 0.0044
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI04",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.3987
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI14",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.5293
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI16",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.1939
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI17",
+     "acc_A1": 0.9985,
+     "acc_A2_rotation": 0.7105
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI18",
+     "acc_A1": 0.9986,
+     "acc_A2_rotation": 0.8473
+    },
+    {
+     "dataset": "Paderborn",
+     "unit": "PU_KI21",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0055
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0889
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_IR_6208",
+     "acc_A1": 0.9928,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_N_6208",
+     "acc_A1": 0.9921,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6204",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6205",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6206",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6207",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 1.0
+    },
+    {
+     "dataset": "HUST",
+     "unit": "HUST_OR_6208",
+     "acc_A1": 1.0,
+     "acc_A2_rotation": 0.0
+    }
+   ],
+   "wilcoxon_p_holm": 1.694188356169908e-06
+  },
+  "rotation_mean_macro_f1": {
+   "B1": {
+    "1D-CNN": 0.4083,
+    "Env-RF": 0.5873,
+    "Env-XGBoost": 0.6069,
+    "ResNet-1D": 0.4849,
+    "WDCNN": 0.417
+   },
+   "B2": {
+    "1D-CNN": 0.2717,
+    "Env-RF": 0.4112,
+    "Env-XGBoost": 0.41,
+    "ResNet-1D": 0.3317,
+    "WDCNN": 0.3501
+   }
+  }
+ },
+ "balanced_accuracy": {
+  "A1|B1_InDataset|1D-CNN": 0.9994,
+  "A1|B1_InDataset|Env-RF": 0.9317,
+  "A1|B1_InDataset|Env-XGBoost": 0.9495,
+  "A1|B1_InDataset|ResNet-1D": 0.9993,
+  "A1|B1_InDataset|WDCNN": 0.9932,
+  "A1|B2_CrossDataset|1D-CNN": 0.3158,
+  "A1|B2_CrossDataset|Env-RF": 0.5538,
+  "A1|B2_CrossDataset|Env-XGBoost": 0.521,
+  "A1|B2_CrossDataset|ResNet-1D": 0.349,
+  "A1|B2_CrossDataset|WDCNN": 0.3905,
+  "A2|B1_InDataset|1D-CNN": 0.5418,
+  "A2|B1_InDataset|Env-RF": 0.6639,
+  "A2|B1_InDataset|Env-XGBoost": 0.6579,
+  "A2|B1_InDataset|ResNet-1D": 0.5543,
+  "A2|B1_InDataset|WDCNN": 0.566,
+  "A2|B2_CrossDataset|1D-CNN": 0.3597,
+  "A2|B2_CrossDataset|Env-RF": 0.5219,
+  "A2|B2_CrossDataset|Env-XGBoost": 0.512,
+  "A2|B2_CrossDataset|ResNet-1D": 0.363,
+  "A2|B2_CrossDataset|WDCNN": 0.4375
+ },
+ "strong_summary": {
+  "macro_f1": "{('B1', 'adabn', 'S-1D-CNN'): 0.4128, ('B1', 'adabn', 'S-FFT-1D-CNN'): 0.5498, ('B1', 'adabn', 'S-ResNet-1D'): 0.4187, ('B1', 'adabn', 'S-WDCNN'): 0.4799, ('B1', 'plain', 'S-1D-CNN'): 0.4128, ('B1', 'plain', 'S-FFT-1D-CNN'): 0.5498, ('B1', 'plain', 'S-ResNet-1D'): 0.4187, ('B1', 'plain', 'S-WDCNN'): 0.4799, ('B2', 'adabn', 'S-1D-CNN'): 0.323, ('B2', 'adabn', 'S-FFT-1D-CNN'): 0.3413, ('B2', 'adabn', 'S-ResNet-1D'): 0.3641, ('B2', 'adabn', 'S-WDCNN'): 0.3262, ('B2', 'plain', 'S-1D-CNN'): 0.2505, ('B2', 'plain', 'S-FFT-1D-CNN'): 0.3424, ('B2', 'plain', 'S-ResNet-1D'): 0.2764, ('B2', 'plain', 'S-WDCNN'): 0.3397}",
+  "ece": "{('B1', 'adabn', 'S-1D-CNN'): 0.4797, ('B1', 'adabn', 'S-FFT-1D-CNN'): 0.2887, ('B1', 'adabn', 'S-ResNet-1D'): 0.4806, ('B1', 'adabn', 'S-WDCNN'): 0.3997, ('B1', 'plain', 'S-1D-CNN'): 0.4797, ('B1', 'plain', 'S-FFT-1D-CNN'): 0.2887, ('B1', 'plain', 'S-ResNet-1D'): 0.4806, ('B1', 'plain', 'S-WDCNN'): 0.3997, ('B2', 'adabn', 'S-1D-CNN'): 0.5689, ('B2', 'adabn', 'S-FFT-1D-CNN'): 0.4611, ('B2', 'adabn', 'S-ResNet-1D'): 0.5416, ('B2', 'adabn', 'S-WDCNN'): 0.5743, ('B2', 'plain', 'S-1D-CNN'): 0.5952, ('B2', 'plain', 'S-FFT-1D-CNN'): 0.4375, ('B2', 'plain', 'S-ResNet-1D'): 0.5953, ('B2', 'plain', 'S-WDCNN'): 0.5269}",
+  "ece_ts": "{('B1', 'adabn', 'S-1D-CNN'): 0.2627, ('B1', 'adabn', 'S-FFT-1D-CNN'): 0.1448, ('B1', 'adabn', 'S-ResNet-1D'): 0.2409, ('B1', 'adabn', 'S-WDCNN'): 0.3057, ('B1', 'plain', 'S-1D-CNN'): 0.2627, ('B1', 'plain', 'S-FFT-1D-CNN'): 0.1448, ('B1', 'plain', 'S-ResNet-1D'): 0.2409, ('B1', 'plain', 'S-WDCNN'): 0.3057, ('B2', 'adabn', 'S-1D-CNN'): 0.1927, ('B2', 'adabn', 'S-FFT-1D-CNN'): 0.2032, ('B2', 'adabn', 'S-ResNet-1D'): 0.226, ('B2', 'adabn', 'S-WDCNN'): 0.3179, ('B2', 'plain', 'S-1D-CNN'): 0.2898, ('B2', 'plain', 'S-FFT-1D-CNN'): 0.2402, ('B2', 'plain', 'S-ResNet-1D'): 0.2976, ('B2', 'plain', 'S-WDCNN'): 0.2603}"
+ },
+ "loro_summary": {
+  "macro_f1": "{('B2', 'adabn', 'S-1D-CNN'): 0.306, ('B2', 'adabn', 'S-ResNet-1D'): 0.3279, ('B2', 'adabn', 'S-WDCNN'): 0.3746, ('B2', 'plain', 'S-1D-CNN'): 0.193, ('B2', 'plain', 'S-ResNet-1D'): 0.2559, ('B2', 'plain', 'S-WDCNN'): 0.3304}",
+  "ece": "{('B2', 'adabn', 'S-1D-CNN'): 0.5752, ('B2', 'adabn', 'S-ResNet-1D'): 0.5733, ('B2', 'adabn', 'S-WDCNN'): 0.526, ('B2', 'plain', 'S-1D-CNN'): 0.6564, ('B2', 'plain', 'S-ResNet-1D'): 0.6156, ('B2', 'plain', 'S-WDCNN'): 0.5202}",
+  "ece_ts": "{('B2', 'adabn', 'S-1D-CNN'): 0.1627, ('B2', 'adabn', 'S-ResNet-1D'): 0.1888, ('B2', 'adabn', 'S-WDCNN'): 0.2497, ('B2', 'plain', 'S-1D-CNN'): 0.3273, ('B2', 'plain', 'S-ResNet-1D'): 0.2884, ('B2', 'plain', 'S-WDCNN'): 0.2439}"
+ }
+}

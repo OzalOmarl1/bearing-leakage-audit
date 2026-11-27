@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "B": 10000,
+    "rng": "RandomState(42)",
+    "bins_ece": 15,
+    "note": "Preregistered analyses missing from the first manuscript draft; see amendment_002.md."
+  },
+  "H1_effect_sizes": {
+    "Env-RF": {
+      "n_units": 15,
+      "mean_diff": 0.3384,
+      "cohens_dz": 1.7337,
+      "rank_biserial_r": 1.0,
+      "wilcoxon_p": 6.103515625e-05,
+      "wilcoxon_p_holm": 0.00030517578125
+    },
+    "Env-XGBoost": {
+      "n_units": 15,
+      "mean_diff": 0.3655,
+      "cohens_dz": 2.4868,
+      "rank_biserial_r": 1.0,
+      "wilcoxon_p": 6.103515625e-05,
+      "wilcoxon_p_holm": 0.00030517578125
+    },
+    "1D-CNN": {
+      "n_units": 15,
+      "mean_diff": 0.5654,
+      "cohens_dz": 3.3548,
+      "rank_biserial_r": 1.0,
+      "wilcoxon_p": 6.103515625e-05,
+      "wilcoxon_p_holm": 0.00030517578125
+    },
+    "WDCNN": {
+      "n_units": 15,
+      "mean_diff": 0.5343,
+      "cohens_dz": 4.0431,
+      "rank_biserial_r": 1.0,
+      "wilcoxon_p": 6.103515625e-05,
+      "wilcoxon_p_holm": 0.00030517578125
+    },
+    "ResNet-1D": {
+      "n_units": 15,
+      "mean_diff": 0.5228,
+      "cohens_dz": 3.0824,
+      "rank_biserial_r": 1.0,
+      "wilcoxon_p": 6.103515625e-05,
+      "wilcoxon_p_holm": 0.00030517578125
+    }
+  },
+  "H3_preregistered_contrasts": {
+    "max_deep_minus_max_env": {
+      "point": -0.0739,
+      "ci_low": -0.1214,
+      "ci_high": -0.0287,
+      "p_one_sided_deep_superior_boot": 0.9995,
+      "p_tost_env_noninferior_delta0.03_boot": 0.0
+    },
+    "mean_deep_minus_mean_env": {
+      "point": -0.13,
+      "ci_low": -0.1682,
+      "ci_high": -0.0878,
+      "p_one_sided_deep_superior_boot": 1.0,
+      "p_tost_env_noninferior_delta0.03_boot": 0.0
+    },
+    "wilcoxon_one_sided_deep_superior_max_based_p": 0.991784393787384,
+    "wilcoxon_one_sided_deep_superior_mean_based_p": 0.9999779621139169,
+    "model_mean_macro_f1_A2B2": {
+      "Env-RF": 0.428,
+      "Env-XGBoost": 0.4304,
+      "1D-CNN": 0.2549,
+      "WDCNN": 0.3566,
+      "ResNet-1D": 0.2862
+    },
+    "n_units": 30
+  },
+  "H4": {
+    "kendall_tau_per_cell": {
+      "A1_B1_Leaky_InDataset": {
+        "tau_f1_vs_ece": -0.8,
+        "p_ece": 0.0833,
+        "tau_f1_vs_brier": -0.8,
+        "p_brier": 0.0833
+      },
+      "A2_B1_Clean_InDataset": {
+        "tau_f1_vs_ece": -0.6,
+        "p_ece": 0.2333,
+        "tau_f1_vs_brier": -0.6,
+        "p_brier": 0.2333
+      },
+      "A1_B2_Leaky_CrossDataset": {
+        "tau_f1_vs_ece": -0.8,
+        "p_ece": 0.0833,
+        "tau_f1_vs_brier": -0.8,
+        "p_brier": 0.0833
+      },
+      "A2_B2_Clean_CrossDataset": {
+        "tau_f1_vs_ece": -0.4,
+        "p_ece": 0.4833,
+        "tau_f1_vs_brier": -0.6,
+        "p_brier": 0.2333
+      }
+    },
+    "delta_ece_A1B2_minus_A2B2": {
+      "Env-RF": {
+        "point": -0.0481,
+        "ci_low": -0.0699,
+        "ci_high": -0.0199
+      },
+      "Env-XGBoost": {
+        "point": -0.0112,
+        "ci_low": -0.0502,
+        "ci_high": 0.0266
+      },
+      "1D-CNN": {
+        "point": 0.1451,
+        "ci_low": 0.1001,
+        "ci_high": 0.1779
+      },
+      "WDCNN": {
+        "point": 0.2024,
+        "ci_low": 0.1661,
+        "ci_high": 0.2263
+      },
+      "ResNet-1D": {
+        "point": 0.0842,
+        "ci_low": 0.0419,
+        "ci_high": 0.1226
+      }
+    },
+    "ece_deep_minus_env_A2B2": {
+      "point": 0.1754,
+      "ci_low": 0.1347,
+      "ci_high": 0.2056,
+      "p_two_sided_boot": 0.0
+    },
+    "brier_ci_B2": {
+      "A1_Env-RF": {
+        "point": 0.612,
+        "ci_low": 0.565,
+        "ci_high": 0.6597
+      },
+      "A1_Env-XGBoost": {
+        "point": 0.8365,
+        "ci_low": 0.739,
+        "ci_high": 0.9366
+      },
+      "A1_1D-CNN": {
+        "point": 1.2352,
+        "ci_low": 1.1536,
+        "ci_high": 1.3237
+      },
+      "A1_WDCNN": {
+        "point": 1.1471,
+        "ci_low": 1.0331,
+        "ci_high": 1.2578
+      },
+      "A1_ResNet-1D": {
+        "point": 1.3264,
+        "ci_low": 1.2365,
+        "ci_high": 1.4203
+      },
+      "A2_Env-RF": {
+        "point": 0.6591,
+        "ci_low": 0.6188,
+        "ci_high": 0.7003
+      },
+      "A2_Env-XGBoost": {
+        "point": 0.8457,
+        "ci_low": 0.7906,
+        "ci_high": 0.8997
+      },
+      "A2_1D-CNN": {
+        "point": 1.0288,
+        "ci_low": 0.9874,
+        "ci_high": 1.0702
+      },
+      "A2_WDCNN": {
+        "point": 0.8515,
+        "ci_low": 0.7761,
+        "ci_high": 0.9234
+      },
+      "A2_ResNet-1D": {
+        "point": 1.1979,
+        "ci_low": 1.124,
+        "ci_high": 1.2712
+      }
+    },
+    "ece_ci_B2": {
+      "A1_Env-RF": {
+        "point": 0.1464,
+        "ci_low": 0.1306,
+        "ci_high": 0.2044
+      },
+      "A1_Env-XGBoost": {
+        "point": 0.3589,
+        "ci_low": 0.3033,
+        "ci_high": 0.4182
+      },
+      "A1_1D-CNN": {
+        "point": 0.5972,
+        "ci_low": 0.5544,
+        "ci_high": 0.6446
+      },
+      "A1_WDCNN": {
+        "point": 0.5538,
+        "ci_low": 0.4949,
+        "ci_high": 0.6109
+      },
+      "A1_ResNet-1D": {
+        "point": 0.6536,
+        "ci_low": 0.6082,
+        "ci_high": 0.7013
+      },
+      "A2_Env-RF": {
+        "point": 0.1945,
+        "ci_low": 0.1879,
+        "ci_high": 0.237
+      },
+      "A2_Env-XGBoost": {
+        "point": 0.3701,
+        "ci_low": 0.344,
+        "ci_high": 0.4017
+      },
+      "A2_1D-CNN": {
+        "point": 0.4522,
+        "ci_low": 0.4341,
+        "ci_high": 0.4873
+      },
+      "A2_WDCNN": {
+        "point": 0.3514,
+        "ci_low": 0.3141,
+        "ci_high": 0.398
+      },
+      "A2_ResNet-1D": {
+        "point": 0.5694,
+        "ci_low": 0.5326,
+        "ci_high": 0.6107
+      }
+    },
+    "H_err_mean_entropy_on_errors": {
+      "A1_B1": {
+        "Env-RF": 0.786,
+        "Env-XGBoost": 0.5191,
+        "1D-CNN": 0.4635,
+        "WDCNN": 0.5455,
+        "ResNet-1D": 0.4753
+      },
+      "A2_B1": {
+        "Env-RF": 0.682,
+        "Env-XGBoost": 0.298,
+        "1D-CNN": 0.522,
+        "WDCNN": 0.5537,
+        "ResNet-1D": 0.2238
+      },
+      "A1_B2": {
+        "Env-RF": 0.8234,
+        "Env-XGBoost": 0.4562,
+        "1D-CNN": 0.1605,
+        "WDCNN": 0.1607,
+        "ResNet-1D": 0.0849
+      },
+      "A2_B2": {
+        "Env-RF": 0.7735,
+        "Env-XGBoost": 0.4107,
+        "1D-CNN": 0.4727,
+        "WDCNN": 0.5247,
+        "ResNet-1D": 0.1772
+      }
+    },
+    "falsification": {
+      "rankings_strictly_concordant_all_cells(tau<=-0.80)": false,
+      "delta_ece_A1_vs_A2_significant_for_any_model": true,
+      "ece_deep_vs_env_significant": true,
+      "H4_falsified": false
+    }
+  },
+  "H2_unperturbed_friedman_conover": {
+    "A2_CrossBearing": {
+      "Env-RF": {
+        "friedman_chi2": 6.5333,
+        "friedman_p": 0.03813332654704519,
+        "mean_rank": {
+          "global_leaky": 2.2333,
+          "train_only": 2.2333,
+          "instance": 1.5333
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 0.06709026065161477,
+          "train_only_vs_instance": 0.06709026065161477
+        }
+      },
+      "Env-XGBoost": {
+        "friedman_chi2": 1.2,
+        "friedman_p": 0.5488116360940265,
+        "mean_rank": {
+          "global_leaky": 2.1,
+          "train_only": 2.1,
+          "instance": 1.8
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 1.0,
+          "train_only_vs_instance": 1.0
+        }
+      },
+      "1D-CNN": {
+        "friedman_chi2": 2.3774,
+        "friedman_p": 0.3046233311938066,
+        "mean_rank": {
+          "global_leaky": 2.1,
+          "train_only": 1.7,
+          "instance": 2.2
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 0.5009804338550925,
+          "global_leaky_vs_instance": 0.7714033072307377,
+          "train_only_vs_instance": 0.46068149989770935
+        }
+      },
+      "WDCNN": {
+        "friedman_chi2": 2.678,
+        "friedman_p": 0.26211208775550227,
+        "mean_rank": {
+          "global_leaky": 1.9,
+          "train_only": 1.7667,
+          "instance": 2.3333
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 0.7121263127641881,
+          "global_leaky_vs_instance": 0.4716559013674342,
+          "train_only_vs_instance": 0.3730866353450504
+        }
+      },
+      "ResNet-1D": {
+        "friedman_chi2": 0.9655,
+        "friedman_p": 0.6170787554426814,
+        "mean_rank": {
+          "global_leaky": 1.9333,
+          "train_only": 1.8667,
+          "instance": 2.2
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 1.0,
+          "train_only_vs_instance": 1.0
+        }
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "Env-RF": {
+        "friedman_chi2": 6.5333,
+        "friedman_p": 0.03813332654704519,
+        "mean_rank": {
+          "global_leaky": 2.2333,
+          "train_only": 2.2333,
+          "instance": 1.5333
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 0.06709026065161477,
+          "train_only_vs_instance": 0.06709026065161477
+        }
+      },
+      "Env-XGBoost": {
+        "friedman_chi2": 1.2,
+        "friedman_p": 0.5488116360940265,
+        "mean_rank": {
+          "global_leaky": 2.1,
+          "train_only": 2.1,
+          "instance": 1.8
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 1.0,
+          "train_only_vs_instance": 1.0
+        }
+      },
+      "1D-CNN": {
+        "friedman_chi2": 0.8444,
+        "friedman_p": 0.6555883369077857,
+        "mean_rank": {
+          "global_leaky": 2.1,
+          "train_only": 1.8333,
+          "instance": 2.0667
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 1.0,
+          "train_only_vs_instance": 1.0
+        }
+      },
+      "WDCNN": {
+        "friedman_chi2": 0.9655,
+        "friedman_p": 0.6170787554426814,
+        "mean_rank": {
+          "global_leaky": 1.9333,
+          "train_only": 1.8667,
+          "instance": 2.2
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 1.0,
+          "train_only_vs_instance": 1.0
+        }
+      },
+      "ResNet-1D": {
+        "friedman_chi2": 1.0877,
+        "friedman_p": 0.5805033835826243,
+        "mean_rank": {
+          "global_leaky": 1.8,
+          "train_only": 2.0333,
+          "instance": 2.1667
+        },
+        "conover_holm": {
+          "global_leaky_vs_train_only": 1.0,
+          "global_leaky_vs_instance": 0.9579924546531564,
+          "train_only_vs_instance": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "B": 10000,
+    "procedure": "two-stage: target-bearing clusters + seeds within pairs (paired)"
+  },
+  "mean_B2_macro_f1": {
+    "Env-RF": {
+      "point": 0.428,
+      "ci_low": 0.3693,
+      "ci_high": 0.4825
+    },
+    "Env-XGBoost": {
+      "point": 0.4304,
+      "ci_low": 0.3781,
+      "ci_high": 0.4784
+    },
+    "1D-CNN": {
+      "point": 0.2549,
+      "ci_low": 0.2113,
+      "ci_high": 0.2998
+    },
+    "WDCNN": {
+      "point": 0.3566,
+      "ci_low": 0.3,
+      "ci_high": 0.4134
+    },
+    "ResNet-1D": {
+      "point": 0.2862,
+      "ci_low": 0.2389,
+      "ci_high": 0.3298
+    },
+    "Env-MLP": {
+      "point": 0.4394,
+      "ci_low": 0.3812,
+      "ci_high": 0.4991
+    },
+    "OT-1D-CNN": {
+      "point": 0.304,
+      "ci_low": 0.25,
+      "ci_high": 0.3541
+    },
+    "OT-WDCNN": {
+      "point": 0.3367,
+      "ci_low": 0.2778,
+      "ci_high": 0.3936
+    },
+    "OT-ResNet-1D": {
+      "point": 0.3125,
+      "ci_low": 0.2683,
+      "ci_high": 0.3523
+    },
+    "FixedHz-Env-RF": {
+      "point": 0.3316,
+      "ci_low": 0.2838,
+      "ci_high": 0.3797
+    },
+    "FixedHz-Env-XGBoost": {
+      "point": 0.3547,
+      "ci_low": 0.3066,
+      "ci_high": 0.3963
+    }
+  },
+  "contrasts": {
+    "best_order_tracked_deep_minus_best_env": {
+      "point": -0.0937,
+      "ci_low": -0.16,
+      "ci_high": -0.0246,
+      "p_one_sided_deep_superior": 0.9949
+    },
+    "best_order_tracked_deep_minus_best_time_deep": {
+      "point": -0.0198,
+      "ci_low": -0.0498,
+      "ci_high": 0.0173
+    },
+    "best_order_tracked_deep_minus_best_fixed_hz_env": {
+      "point": -0.018,
+      "ci_low": -0.0788,
+      "ci_high": 0.0558
+    },
+    "OT-1D-CNN_minus_1D-CNN": {
+      "point": 0.0491,
+      "ci_low": 0.0034,
+      "ci_high": 0.0961
+    },
+    "OT-WDCNN_minus_WDCNN": {
+      "point": -0.0198,
+      "ci_low": -0.0524,
+      "ci_high": 0.0112
+    },
+    "OT-ResNet-1D_minus_ResNet-1D": {
+      "point": 0.0264,
+      "ci_low": -0.0147,
+      "ci_high": 0.0719
+    },
+    "Env-MLP_minus_Env-RF": {
+      "point": 0.0114,
+      "ci_low": -0.044,
+      "ci_high": 0.0738
+    },
+    "Env-MLP_minus_Env-XGBoost": {
+      "point": 0.009,
+      "ci_low": -0.0414,
+      "ci_high": 0.0648
+    }
+  },
+  "excluding_CWRU_target": {
+    "pairs": [
+      "CWRU->Paderborn",
+      "CWRU->HUST",
+      "Paderborn->HUST",
+      "HUST->Paderborn"
+    ],
+    "mean_B2_macro_f1": {
+      "Env-RF": {
+        "point": 0.3706,
+        "ci_low": 0.2977,
+        "ci_high": 0.4327
+      },
+      "Env-XGBoost": {
+        "point": 0.4011,
+        "ci_low": 0.3342,
+        "ci_high": 0.4589
+      },
+      "1D-CNN": {
+        "point": 0.2749,
+        "ci_low": 0.2289,
+        "ci_high": 0.3182
+      },
+      "WDCNN": {
+        "point": 0.3934,
+        "ci_low": 0.3249,
+        "ci_high": 0.4572
+      },
+      "ResNet-1D": {
+        "point": 0.3041,
+        "ci_low": 0.2451,
+        "ci_high": 0.3548
+      },
+      "Env-MLP": {
+        "point": 0.4261,
+        "ci_low": 0.3545,
+        "ci_high": 0.4951
+      },
+      "OT-1D-CNN": {
+        "point": 0.3183,
+        "ci_low": 0.2534,
+        "ci_high": 0.373
+      },
+      "OT-WDCNN": {
+        "point": 0.3873,
+        "ci_low": 0.3149,
+        "ci_high": 0.4556
+      },
+      "OT-ResNet-1D": {
+        "point": 0.32,
+        "ci_low": 0.27,
+        "ci_high": 0.362
+      },
+      "FixedHz-Env-RF": {
+        "point": 0.3207,
+        "ci_low": 0.2688,
+        "ci_high": 0.3721
+      },
+      "FixedHz-Env-XGBoost": {
+        "point": 0.3481,
+        "ci_low": 0.3002,
+        "ci_high": 0.3928
+      }
+    },
+    "best_time_deep_minus_best_env": {
+      "point": -0.0076,
+      "ci_low": -0.0967,
+      "ci_high": 0.0801,
+      "p_one_sided_first_superior": 0.5721
+    },
+    "best_order_tracked_deep_minus_best_env": {
+      "point": -0.0138,
+      "ci_low": -0.0965,
+      "ci_high": 0.0724,
+      "p_one_sided_first_superior": 0.6328
+    },
+    "best_time_deep_minus_best_fixed_hz_env": {
+      "point": 0.0453,
+      "ci_low": -0.0354,
+      "ci_high": 0.1181,
+      "p_one_sided_first_superior": 0.1415
+    },
+    "Env-MLP_minus_Env-RF": {
+      "point": 0.0555,
+      "ci_low": 0.0047,
+      "ci_high": 0.1125
+    },
+    "Env-MLP_minus_Env-XGBoost": {
+      "point": 0.0251,
+      "ci_low": -0.0267,
+      "ci_high": 0.0761
+    },
+    "mean_deep_minus_mean_env": {
+      "point": -0.0617,
+      "ci_low": -0.1316,
+      "ci_high": 0.0133
+    }
+  }
+}

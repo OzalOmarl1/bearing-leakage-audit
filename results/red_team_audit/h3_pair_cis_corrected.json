@@ -1,0 +1,393 @@
+{
+  "meta": {
+    "description": "Corrected H3 pair-by-pair CIs: bootstrap statistic = mean over seeds of per-seed Macro-F1 on resampled target bearings (matches the reported point estimate). Supersedes the CIs in phase3_5_redteam_report.json -> 2_true_cluster_level_inference -> H3_pair_by_pair_target_bearing_cluster_bootstrap.",
+    "n_boot": 10000,
+    "rng": "numpy RandomState(42), same draw order as the original audit"
+  },
+  "pairs": {
+    "CWRU_to_Paderborn": {
+      "n_target_bearing_clusters": 17,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.3642,
+          "cluster_boot_ci_low": 0.319,
+          "cluster_boot_ci_high": 0.4006
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.3722,
+          "cluster_boot_ci_low": 0.3354,
+          "cluster_boot_ci_high": 0.4027
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.3573,
+          "cluster_boot_ci_low": 0.2917,
+          "cluster_boot_ci_high": 0.4108
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.3565,
+          "cluster_boot_ci_low": 0.2682,
+          "cluster_boot_ci_high": 0.4419
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.2905,
+          "cluster_boot_ci_low": 0.2295,
+          "cluster_boot_ci_high": 0.3453
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.0069,
+          "cluster_ci_low": -0.0798,
+          "cluster_ci_high": 0.0638
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.0078,
+          "cluster_ci_low": -0.1232,
+          "cluster_ci_high": 0.107
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0738,
+          "cluster_ci_low": -0.1618,
+          "cluster_ci_high": 0.0145
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.0148,
+          "cluster_ci_low": -0.085,
+          "cluster_ci_high": 0.0456
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.0157,
+          "cluster_ci_low": -0.1107,
+          "cluster_ci_high": 0.0764
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0817,
+          "cluster_ci_low": -0.1605,
+          "cluster_ci_high": -0.0033
+        }
+      }
+    },
+    "CWRU_to_HUST": {
+      "n_target_bearing_clusters": 15,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.3406,
+          "cluster_boot_ci_low": 0.2361,
+          "cluster_boot_ci_high": 0.4259
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.4842,
+          "cluster_boot_ci_low": 0.3521,
+          "cluster_boot_ci_high": 0.5854
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.3635,
+          "cluster_boot_ci_low": 0.2789,
+          "cluster_boot_ci_high": 0.4184
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.4319,
+          "cluster_boot_ci_low": 0.3475,
+          "cluster_boot_ci_high": 0.4976
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.2877,
+          "cluster_boot_ci_low": 0.1465,
+          "cluster_boot_ci_high": 0.4029
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": 0.0229,
+          "cluster_ci_low": -0.1178,
+          "cluster_ci_high": 0.1611
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": 0.0913,
+          "cluster_ci_low": -0.0499,
+          "cluster_ci_high": 0.2323
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0529,
+          "cluster_ci_low": -0.2324,
+          "cluster_ci_high": 0.1267
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.1207,
+          "cluster_ci_low": -0.2489,
+          "cluster_ci_high": 0.0263
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.0523,
+          "cluster_ci_low": -0.1885,
+          "cluster_ci_high": 0.1013
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.1965,
+          "cluster_ci_low": -0.3734,
+          "cluster_ci_high": -0.01
+        }
+      }
+    },
+    "Paderborn_to_CWRU": {
+      "n_target_bearing_clusters": 15,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.5988,
+          "cluster_boot_ci_low": 0.5408,
+          "cluster_boot_ci_high": 0.6504
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.5262,
+          "cluster_boot_ci_low": 0.4013,
+          "cluster_boot_ci_high": 0.618
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.1762,
+          "cluster_boot_ci_low": 0.1118,
+          "cluster_boot_ci_high": 0.2289
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.3393,
+          "cluster_boot_ci_low": 0.2511,
+          "cluster_boot_ci_high": 0.4325
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.2286,
+          "cluster_boot_ci_low": 0.1557,
+          "cluster_boot_ci_high": 0.2983
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.4226,
+          "cluster_ci_low": -0.4968,
+          "cluster_ci_high": -0.3466
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.2595,
+          "cluster_ci_low": -0.3673,
+          "cluster_ci_high": -0.1528
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.3702,
+          "cluster_ci_low": -0.4594,
+          "cluster_ci_high": -0.2829
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.35,
+          "cluster_ci_low": -0.4582,
+          "cluster_ci_high": -0.2155
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.1869,
+          "cluster_ci_low": -0.3339,
+          "cluster_ci_high": -0.0299
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.2976,
+          "cluster_ci_low": -0.4263,
+          "cluster_ci_high": -0.1522
+        }
+      }
+    },
+    "Paderborn_to_HUST": {
+      "n_target_bearing_clusters": 15,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.4148,
+          "cluster_boot_ci_low": 0.2205,
+          "cluster_boot_ci_high": 0.5975
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.4117,
+          "cluster_boot_ci_low": 0.2561,
+          "cluster_boot_ci_high": 0.5679
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.1574,
+          "cluster_boot_ci_low": 0.0922,
+          "cluster_boot_ci_high": 0.2256
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.4985,
+          "cluster_boot_ci_low": 0.3506,
+          "cluster_boot_ci_high": 0.6204
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.3171,
+          "cluster_boot_ci_low": 0.2227,
+          "cluster_boot_ci_high": 0.3983
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.2573,
+          "cluster_ci_low": -0.4154,
+          "cluster_ci_high": -0.0921
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": 0.0838,
+          "cluster_ci_low": -0.1562,
+          "cluster_ci_high": 0.339
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0977,
+          "cluster_ci_low": -0.3098,
+          "cluster_ci_high": 0.1207
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.2542,
+          "cluster_ci_low": -0.3972,
+          "cluster_ci_high": -0.115
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": 0.0868,
+          "cluster_ci_low": -0.1393,
+          "cluster_ci_high": 0.32
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0946,
+          "cluster_ci_low": -0.2904,
+          "cluster_ci_high": 0.1039
+        }
+      }
+    },
+    "HUST_to_CWRU": {
+      "n_target_bearing_clusters": 15,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.4868,
+          "cluster_boot_ci_low": 0.3797,
+          "cluster_boot_ci_high": 0.5882
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.4521,
+          "cluster_boot_ci_low": 0.3694,
+          "cluster_boot_ci_high": 0.5626
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.2538,
+          "cluster_boot_ci_low": 0.16,
+          "cluster_boot_ci_high": 0.3881
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.2263,
+          "cluster_boot_ci_low": 0.1684,
+          "cluster_boot_ci_high": 0.2992
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.2718,
+          "cluster_boot_ci_low": 0.2084,
+          "cluster_boot_ci_high": 0.3913
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.233,
+          "cluster_ci_low": -0.3806,
+          "cluster_ci_high": -0.0684
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.2605,
+          "cluster_ci_low": -0.3518,
+          "cluster_ci_high": -0.1734
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.215,
+          "cluster_ci_low": -0.3281,
+          "cluster_ci_high": -0.1062
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.1983,
+          "cluster_ci_low": -0.3674,
+          "cluster_ci_high": -0.0293
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.2258,
+          "cluster_ci_low": -0.3303,
+          "cluster_ci_high": -0.1516
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.1803,
+          "cluster_ci_low": -0.3092,
+          "cluster_ci_high": -0.0771
+        }
+      }
+    },
+    "HUST_to_Paderborn": {
+      "n_target_bearing_clusters": 17,
+      "models": {
+        "Env-RF": {
+          "mean_f1_across_5seeds": 0.3627,
+          "cluster_boot_ci_low": 0.3056,
+          "cluster_boot_ci_high": 0.4132
+        },
+        "Env-XGBoost": {
+          "mean_f1_across_5seeds": 0.3362,
+          "cluster_boot_ci_low": 0.2716,
+          "cluster_boot_ci_high": 0.3992
+        },
+        "1D-CNN": {
+          "mean_f1_across_5seeds": 0.2212,
+          "cluster_boot_ci_low": 0.1954,
+          "cluster_boot_ci_high": 0.2471
+        },
+        "WDCNN": {
+          "mean_f1_across_5seeds": 0.2869,
+          "cluster_boot_ci_low": 0.2164,
+          "cluster_boot_ci_high": 0.3516
+        },
+        "ResNet-1D": {
+          "mean_f1_across_5seeds": 0.3212,
+          "cluster_boot_ci_low": 0.2473,
+          "cluster_boot_ci_high": 0.3848
+        }
+      },
+      "differences_vs_EnvRF": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.1415,
+          "cluster_ci_low": -0.1956,
+          "cluster_ci_high": -0.0816
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.0759,
+          "cluster_ci_low": -0.1267,
+          "cluster_ci_high": -0.0231
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.0415,
+          "cluster_ci_low": -0.1022,
+          "cluster_ci_high": 0.0189
+        }
+      },
+      "differences_vs_EnvXGB": {
+        "1D-CNN": {
+          "diff_deep_minus_ref": -0.115,
+          "cluster_ci_low": -0.1784,
+          "cluster_ci_high": -0.0507
+        },
+        "WDCNN": {
+          "diff_deep_minus_ref": -0.0493,
+          "cluster_ci_low": -0.101,
+          "cluster_ci_high": 0.0026
+        },
+        "ResNet-1D": {
+          "diff_deep_minus_ref": -0.015,
+          "cluster_ci_low": -0.0797,
+          "cluster_ci_high": 0.0494
+        }
+      }
+    }
+  }
+}

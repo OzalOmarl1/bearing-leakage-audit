@@ -1,0 +1,20 @@
+logrms CWRU done
+logrms Paderborn done
+logrms HUST done
+regime  model 
+B1      Env-RF    0.4710
+B2      Env-RF    0.3795
+Name: macro_f1, dtype: float64
+CWRU native windows (5102, 168) same groups True bands {np.str_('10000-16000'): np.int64(1285), np.str_('2000-5500'): np.int64(3132), np.str_('5500-10000'): np.int64(685)}
+Paderborn native windows (15370, 168) same groups True bands {np.str_('10000-16000'): np.int64(2213), np.str_('16000-24000'): np.int64(13066), np.str_('5500-10000'): np.int64(91)}
+HUST native windows (2700, 168) same groups True bands {np.str_('10000-16000'): np.int64(360), np.str_('16000-24000'): np.int64(660), np.str_('2000-5500'): np.int64(1380), np.str_('5500-10000'): np.int64(300)}
+native_band CWRU done
+native_band Paderborn done
+native_band HUST done
+regime  model      
+B1      Env-RF         0.5232
+        Env-XGBoost    0.4984
+B2      Env-RF         0.2388
+        Env-XGBoost    0.2554
+Name: macro_f1, dtype: float64
+total 197s

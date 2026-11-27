@@ -1,0 +1,28 @@
+[    39s] rotation CWRU fold 1/7 done
+[    60s] rotation CWRU fold 2/7 done
+[    80s] rotation CWRU fold 3/7 done
+[    97s] rotation CWRU fold 4/7 done
+[   111s] rotation CWRU fold 5/7 done
+[   131s] rotation CWRU fold 6/7 done
+[   150s] rotation CWRU fold 7/7 done
+[   195s] rotation Paderborn fold 1/6 done
+[   238s] rotation Paderborn fold 2/6 done
+[   282s] rotation Paderborn fold 3/6 done
+[   324s] rotation Paderborn fold 4/6 done
+[   371s] rotation Paderborn fold 5/6 done
+[   415s] rotation Paderborn fold 6/6 done
+[   425s] rotation HUST fold 1/5 done
+[   435s] rotation HUST fold 2/5 done
+[   445s] rotation HUST fold 3/5 done
+[   454s] rotation HUST fold 4/5 done
+[   464s] rotation HUST fold 5/5 done
+[   477s] dense CWRU (10200, 2048)
+[   477s] dense Paderborn (30725, 2048)
+[   477s] dense HUST (5400, 2048)
+Traceback (most recent call last):
+  File "<repo>\scripts\revision_gpu.py", line 330, in <module>
+    {"rotation": stage_rotation, "strong": stage_strong, "loro": stage_loro}[st]()
+  File "<repo>\scripts\revision_gpu.py", line 287, in stage_strong
+    store = eval_strong(model, sc(b["windows"][va]), b["labels"][va], evals, rows,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: eval_strong() got multiple values for argument 'model'

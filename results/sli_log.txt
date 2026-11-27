@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "B": 10000,
+  "unit_in_dataset": "dataset x seed (seeds resampled within dataset)",
+  "unit_cross_dataset": "target bearing cluster (class-stratified, shared per target dataset)"
+ },
+ "core_2x2_split_level": {
+  "Env-RF": {
+   "Delta_leak_B1": {
+    "point": 0.3492,
+    "ci_low": 0.2878,
+    "ci_high": 0.41
+   },
+   "Delta_leak_B2": {
+    "point": 0.0471,
+    "ci_low": -0.0093,
+    "ci_high": 0.1042
+   },
+   "Delta_domain_A2": {
+    "point": 0.1699,
+    "ci_low": 0.0992,
+    "ci_high": 0.2486
+   },
+   "Delta_total": {
+    "point": 0.5191,
+    "ci_low": 0.4571,
+    "ci_high": 0.58
+   },
+   "I_AxB": {
+    "point": 0.3021,
+    "ci_low": 0.2223,
+    "ci_high": 0.3724
+   },
+   "per_dataset_Delta_leak_B1": {
+    "CWRU": {
+     "mean": 0.3262,
+     "sd": 0.1194,
+     "min": 0.1845,
+     "max": 0.4287
+    },
+    "Paderborn": {
+     "mean": 0.2174,
+     "sd": 0.0988,
+     "min": 0.0984,
+     "max": 0.3069
+    },
+    "HUST": {
+     "mean": 0.504,
+     "sd": 0.178,
+     "min": 0.3021,
+     "max": 0.7247
+    }
+   }
+  },
+  "Env-XGBoost": {
+   "Delta_leak_B1": {
+    "point": 0.3674,
+    "ci_low": 0.3238,
+    "ci_high": 0.4122
+   },
+   "Delta_leak_B2": {
+    "point": 0.0717,
+    "ci_low": 0.0237,
+    "ci_high": 0.119
+   },
+   "Delta_domain_A2": {
+    "point": 0.2084,
+    "ci_low": 0.148,
+    "ci_high": 0.2718
+   },
+   "Delta_total": {
+    "point": 0.5758,
+    "ci_low": 0.5322,
+    "ci_high": 0.6183
+   },
+   "I_AxB": {
+    "point": 0.2957,
+    "ci_low": 0.2293,
+    "ci_high": 0.3631
+   },
+   "per_dataset_Delta_leak_B1": {
+    "CWRU": {
+     "mean": 0.3923,
+     "sd": 0.0829,
+     "min": 0.272,
+     "max": 0.4964
+    },
+    "Paderborn": {
+     "mean": 0.2485,
+     "sd": 0.0898,
+     "min": 0.1456,
+     "max": 0.3563
+    },
+    "HUST": {
+     "mean": 0.4613,
+     "sd": 0.1205,
+     "min": 0.3051,
+     "max": 0.6384
+    }
+   }
+  },
+  "1D-CNN": {
+   "Delta_leak_B1": {
+    "point": 0.5425,
+    "ci_low": 0.4688,
+    "ci_high": 0.6232
+   },
+   "Delta_leak_B2": {
+    "point": -0.0187,
+    "ci_low": -0.0528,
+    "ci_high": 0.0129
+   },
+   "Delta_domain_A2": {
+    "point": 0.1972,
+    "ci_low": 0.1161,
+    "ci_high": 0.2762
+   },
+   "Delta_total": {
+    "point": 0.7397,
+    "ci_low": 0.7043,
+    "ci_high": 0.7732
+   },
+   "I_AxB": {
+    "point": 0.5612,
+    "ci_low": 0.4781,
+    "ci_high": 0.6468
+   },
+   "per_dataset_Delta_leak_B1": {
+    "CWRU": {
+     "mean": 0.5143,
+     "sd": 0.1881,
+     "min": 0.3004,
+     "max": 0.793
+    },
+    "Paderborn": {
+     "mean": 0.5839,
+     "sd": 0.1518,
+     "min": 0.4413,
+     "max": 0.7876
+    },
+    "HUST": {
+     "mean": 0.5292,
+     "sd": 0.1702,
+     "min": 0.4444,
+     "max": 0.8333
+    }
+   }
+  },
+  "WDCNN": {
+   "Delta_leak_B1": {
+    "point": 0.5382,
+    "ci_low": 0.4688,
+    "ci_high": 0.6012
+   },
+   "Delta_leak_B2": {
+    "point": -0.0095,
+    "ci_low": -0.0491,
+    "ci_high": 0.0338
+   },
+   "Delta_domain_A2": {
+    "point": 0.1022,
+    "ci_low": 0.0234,
+    "ci_high": 0.187
+   },
+   "Delta_total": {
+    "point": 0.6404,
+    "ci_low": 0.6041,
+    "ci_high": 0.6794
+   },
+   "I_AxB": {
+    "point": 0.5477,
+    "ci_low": 0.4609,
+    "ci_high": 0.6265
+   },
+   "per_dataset_Delta_leak_B1": {
+    "CWRU": {
+     "mean": 0.5677,
+     "sd": 0.189,
+     "min": 0.2453,
+     "max": 0.7401
+    },
+    "Paderborn": {
+     "mean": 0.5395,
+     "sd": 0.1608,
+     "min": 0.3184,
+     "max": 0.7685
+    },
+    "HUST": {
+     "mean": 0.5074,
+     "sd": 0.0751,
+     "min": 0.4345,
+     "max": 0.6259
+    }
+   }
+  },
+  "ResNet-1D": {
+   "Delta_leak_B1": {
+    "point": 0.4719,
+    "ci_low": 0.3874,
+    "ci_high": 0.5478
+   },
+   "Delta_leak_B2": {
+    "point": -0.0415,
+    "ci_low": -0.0731,
+    "ci_high": -0.0126
+   },
+   "Delta_domain_A2": {
+    "point": 0.2174,
+    "ci_low": 0.1373,
+    "ci_high": 0.3068
+   },
+   "Delta_total": {
+    "point": 0.6894,
+    "ci_low": 0.6671,
+    "ci_high": 0.7131
+   },
+   "I_AxB": {
+    "point": 0.5134,
+    "ci_low": 0.4133,
+    "ci_high": 0.6036
+   },
+   "per_dataset_Delta_leak_B1": {
+    "CWRU": {
+     "mean": 0.3558,
+     "sd": 0.2089,
+     "min": 0.0,
+     "max": 0.5487
+    },
+    "Paderborn": {
+     "mean": 0.5596,
+     "sd": 0.2195,
+     "min": 0.2237,
+     "max": 0.7755
+    },
+    "HUST": {
+     "mean": 0.5003,
+     "sd": 0.0834,
+     "min": 0.4395,
+     "max": 0.641
+    }
+   }
+  }
+ },
+ "H2_split_level": {
+  "A2_CrossBearing": {
+   "Env-RF": {
+    "Delta_norm": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0
+    },
+    "Delta_inst": {
+     "point": -0.0466,
+     "ci_low": -0.0704,
+     "ci_high": -0.0229
+    }
+   },
+   "Env-XGBoost": {
+    "Delta_norm": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0
+    },
+    "Delta_inst": {
+     "point": 0.0005,
+     "ci_low": -0.0414,
+     "ci_high": 0.0518
+    }
+   },
+   "1D-CNN": {
+    "Delta_norm": {
+     "point": 0.0107,
+     "ci_low": -0.0277,
+     "ci_high": 0.0601
+    },
+    "Delta_inst": {
+     "point": 0.0366,
+     "ci_low": -0.0384,
+     "ci_high": 0.1324
+    }
+   },
+   "WDCNN": {
+    "Delta_norm": {
+     "point": -0.0139,
+     "ci_low": -0.0559,
+     "ci_high": 0.0323
+    },
+    "Delta_inst": {
+     "point": 0.0462,
+     "ci_low": -0.0185,
+     "ci_high": 0.1176
+    }
+   },
+   "ResNet-1D": {
+    "Delta_norm": {
+     "point": -0.0258,
+     "ci_low": -0.082,
+     "ci_high": 0.0236
+    },
+    "Delta_inst": {
+     "point": -0.0161,
+     "ci_low": -0.1291,
+     "ci_high": 0.0879
+    }
+   }
+  },
+  "A2_CrossCondition_3Class": {
+   "Env-RF": {
+    "Delta_norm": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0
+    },
+    "Delta_inst": {
+     "point": -0.064,
+     "ci_low": -0.0859,
+     "ci_high": -0.0412
+    }
+   },
+   "Env-XGBoost": {
+    "Delta_norm": {
+     "point": 0.0,
+     "ci_low": 0.0,
+     "ci_high": 0.0
+    },
+    "Delta_inst": {
+     "point": -0.0191,
+     "ci_low": -0.0654,
+     "ci_high": 0.0361
+    }
+   },
+   "1D-CNN": {
+    "Delta_norm": {
+     "point": 0.0062,
+     "ci_low": -0.0534,
+     "ci_high": 0.0761
+    },
+    "Delta_inst": {
+     

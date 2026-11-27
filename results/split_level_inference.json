@@ -1,0 +1,510 @@
+{
+  "meta": {
+    "B": 10000,
+    "unit_in_dataset": "dataset x seed (seeds resampled within dataset)",
+    "unit_cross_dataset": "target bearing cluster (class-stratified, shared per target dataset)"
+  },
+  "core_2x2_split_level": {
+    "Env-RF": {
+      "Delta_leak_B1": {
+        "point": 0.3384,
+        "ci_low": 0.2643,
+        "ci_high": 0.4092
+      },
+      "Delta_leak_B2": {
+        "point": 0.0394,
+        "ci_low": -0.0103,
+        "ci_high": 0.0891
+      },
+      "Delta_domain_A2": {
+        "point": 0.1656,
+        "ci_low": 0.0847,
+        "ci_high": 0.2547
+      },
+      "Delta_total": {
+        "point": 0.5041,
+        "ci_low": 0.4508,
+        "ci_high": 0.5551
+      },
+      "I_AxB": {
+        "point": 0.299,
+        "ci_low": 0.2082,
+        "ci_high": 0.3802
+      },
+      "per_dataset_Delta_leak_B1": {
+        "CWRU": {
+          "mean": 0.2939,
+          "sd": 0.192,
+          "min": 0.0,
+          "max": 0.4813
+        },
+        "Paderborn": {
+          "mean": 0.2174,
+          "sd": 0.0988,
+          "min": 0.0984,
+          "max": 0.3069
+        },
+        "HUST": {
+          "mean": 0.504,
+          "sd": 0.178,
+          "min": 0.3021,
+          "max": 0.7247
+        }
+      }
+    },
+    "Env-XGBoost": {
+      "Delta_leak_B1": {
+        "point": 0.3655,
+        "ci_low": 0.3124,
+        "ci_high": 0.4252
+      },
+      "Delta_leak_B2": {
+        "point": 0.009,
+        "ci_low": -0.0268,
+        "ci_high": 0.0434
+      },
+      "Delta_domain_A2": {
+        "point": 0.153,
+        "ci_low": 0.0819,
+        "ci_high": 0.224
+      },
+      "Delta_total": {
+        "point": 0.5185,
+        "ci_low": 0.4837,
+        "ci_high": 0.5532
+      },
+      "I_AxB": {
+        "point": 0.3565,
+        "ci_low": 0.2862,
+        "ci_high": 0.4295
+      },
+      "per_dataset_Delta_leak_B1": {
+        "CWRU": {
+          "mean": 0.3868,
+          "sd": 0.1545,
+          "min": 0.258,
+          "max": 0.6506
+        },
+        "Paderborn": {
+          "mean": 0.2485,
+          "sd": 0.0898,
+          "min": 0.1456,
+          "max": 0.3563
+        },
+        "HUST": {
+          "mean": 0.4613,
+          "sd": 0.1205,
+          "min": 0.3051,
+          "max": 0.6384
+        }
+      }
+    },
+    "1D-CNN": {
+      "Delta_leak_B1": {
+        "point": 0.5654,
+        "ci_low": 0.4861,
+        "ci_high": 0.6469
+      },
+      "Delta_leak_B2": {
+        "point": 0.0129,
+        "ci_low": -0.0231,
+        "ci_high": 0.0476
+      },
+      "Delta_domain_A2": {
+        "point": 0.1791,
+        "ci_low": 0.0948,
+        "ci_high": 0.2627
+      },
+      "Delta_total": {
+        "point": 0.7445,
+        "ci_low": 0.7098,
+        "ci_high": 0.7785
+      },
+      "I_AxB": {
+        "point": 0.5525,
+        "ci_low": 0.4636,
+        "ci_high": 0.6425
+      },
+      "per_dataset_Delta_leak_B1": {
+        "CWRU": {
+          "mean": 0.5829,
+          "sd": 0.212,
+          "min": 0.3316,
+          "max": 0.8129
+        },
+        "Paderborn": {
+          "mean": 0.5839,
+          "sd": 0.1518,
+          "min": 0.4413,
+          "max": 0.7876
+        },
+        "HUST": {
+          "mean": 0.5292,
+          "sd": 0.1702,
+          "min": 0.4444,
+          "max": 0.8333
+        }
+      }
+    },
+    "WDCNN": {
+      "Delta_leak_B1": {
+        "point": 0.5343,
+        "ci_low": 0.4705,
+        "ci_high": 0.5961
+      },
+      "Delta_leak_B2": {
+        "point": -0.0102,
+        "ci_low": -0.0494,
+        "ci_high": 0.0336
+      },
+      "Delta_domain_A2": {
+        "point": 0.1024,
+        "ci_low": 0.0296,
+        "ci_high": 0.1795
+      },
+      "Delta_total": {
+        "point": 0.6367,
+        "ci_low": 0.6014,
+        "ci_high": 0.6749
+      },
+      "I_AxB": {
+        "point": 0.5445,
+        "ci_low": 0.4615,
+        "ci_high": 0.6215
+      },
+      "per_dataset_Delta_leak_B1": {
+        "CWRU": {
+          "mean": 0.5561,
+          "sd": 0.1676,
+          "min": 0.3006,
+          "max": 0.7027
+        },
+        "Paderborn": {
+          "mean": 0.5395,
+          "sd": 0.1608,
+          "min": 0.3184,
+          "max": 0.7685
+        },
+        "HUST": {
+          "mean": 0.5074,
+          "sd": 0.0751,
+          "min": 0.4345,
+          "max": 0.6259
+        }
+      }
+    },
+    "ResNet-1D": {
+      "Delta_leak_B1": {
+        "point": 0.5228,
+        "ci_low": 0.4416,
+        "ci_high": 0.6027
+      },
+      "Delta_leak_B2": {
+        "point": -0.0043,
+        "ci_low": -0.0331,
+        "ci_high": 0.0223
+      },
+      "Delta_domain_A2": {
+        "point": 0.1903,
+        "ci_low": 0.1095,
+        "ci_high": 0.2759
+      },
+      "Delta_total": {
+        "point": 0.7131,
+        "ci_low": 0.694,
+        "ci_high": 0.7349
+      },
+      "I_AxB": {
+        "point": 0.5271,
+        "ci_low": 0.4365,
+        "ci_high": 0.6122
+      },
+      "per_dataset_Delta_leak_B1": {
+        "CWRU": {
+          "mean": 0.5085,
+          "sd": 0.2073,
+          "min": 0.2312,
+          "max": 0.7865
+        },
+        "Paderborn": {
+          "mean": 0.5596,
+          "sd": 0.2195,
+          "min": 0.2237,
+          "max": 0.7755
+        },
+        "HUST": {
+          "mean": 0.5003,
+          "sd": 0.0834,
+          "min": 0.4395,
+          "max": 0.641
+        }
+      }
+    }
+  },
+  "H2_split_level": {
+    "A2_CrossBearing": {
+      "Env-RF": {
+        "Delta_norm": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst": {
+          "point": -0.0589,
+          "ci_low": -0.0887,
+          "ci_high": -0.0275
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst": {
+          "point": -0.0016,
+          "ci_low": -0.0499,
+          "ci_high": 0.0554
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm": {
+          "point": 0.0396,
+          "ci_low": -0.0188,
+          "ci_high": 0.1067
+        },
+        "Delta_inst": {
+          "point": 0.0676,
+          "ci_low": -0.0149,
+          "ci_high": 0.1531
+        }
+      },
+      "WDCNN": {
+        "Delta_norm": {
+          "point": -0.0242,
+          "ci_low": -0.0642,
+          "ci_high": 0.0196
+        },
+        "Delta_inst": {
+          "point": 0.0376,
+          "ci_low": -0.0273,
+          "ci_high": 0.1079
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm": {
+          "point": 0.0143,
+          "ci_low": -0.0611,
+          "ci_high": 0.0894
+        },
+        "Delta_inst": {
+          "point": 0.0226,
+          "ci_low": -0.0891,
+          "ci_high": 0.1276
+        }
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "Env-RF": {
+        "Delta_norm": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst": {
+          "point": -0.0621,
+          "ci_low": -0.087,
+          "ci_high": -0.0364
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst": {
+          "point": -0.0301,
+          "ci_low": -0.0707,
+          "ci_high": 0.0155
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm": {
+          "point": 0.0395,
+          "ci_low": -0.0449,
+          "ci_high": 0.1379
+        },
+        "Delta_inst": {
+          "point": 0.0425,
+          "ci_low": -0.0432,
+          "ci_high": 0.123
+        }
+      },
+      "WDCNN": {
+        "Delta_norm": {
+          "point": -0.0181,
+          "ci_low": -0.0689,
+          "ci_high": 0.0433
+        },
+        "Delta_inst": {
+          "point": 0.016,
+          "ci_low": -0.0617,
+          "ci_high": 0.106
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm": {
+          "point": -0.0123,
+          "ci_low": -0.1053,
+          "ci_high": 0.0986
+        },
+        "Delta_inst": {
+          "point": -0.0131,
+          "ci_low": -0.1568,
+          "ci_high": 0.1156
+        }
+      }
+    },
+    "CrossRig": {
+      "Env-RF": {
+        "Delta_inst": {
+          "point": -0.1318,
+          "ci_low": -0.1815,
+          "ci_high": -0.0843
+        },
+        "Delta_global_target_stats": {
+          "point": -0.0555,
+          "ci_low": -0.0928,
+          "ci_high": -0.0206
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_inst": {
+          "point": -0.1229,
+          "ci_low": -0.171,
+          "ci_high": -0.0831
+        },
+        "Delta_global_target_stats": {
+          "point": -0.0511,
+          "ci_low": -0.0846,
+          "ci_high": -0.0171
+        }
+      },
+      "1D-CNN": {
+        "Delta_inst": {
+          "point": 0.0274,
+          "ci_low": -0.0376,
+          "ci_high": 0.0967
+        },
+        "Delta_global_target_stats": {
+          "point": 0.0055,
+          "ci_low": -0.0135,
+          "ci_high": 0.0244
+        }
+      },
+      "WDCNN": {
+        "Delta_inst": {
+          "point": -0.0816,
+          "ci_low": -0.1269,
+          "ci_high": -0.0369
+        },
+        "Delta_global_target_stats": {
+          "point": -0.0722,
+          "ci_low": -0.0991,
+          "ci_high": -0.0457
+        }
+      },
+      "ResNet-1D": {
+        "Delta_inst": {
+          "point": -0.0577,
+          "ci_low": -0.0901,
+          "ci_high": -0.0248
+        },
+        "Delta_global_target_stats": {
+          "point": -0.0034,
+          "ci_low": -0.0281,
+          "ci_high": 0.0231
+        }
+      }
+    }
+  },
+  "B2_target_cluster": {
+    "Delta_leak_B2_target_cluster": {
+      "Env-RF": {
+        "point": 0.0394,
+        "ci_low": 0.0162,
+        "ci_high": 0.0656
+      },
+      "Env-XGBoost": {
+        "point": 0.009,
+        "ci_low": -0.0244,
+        "ci_high": 0.042
+      },
+      "1D-CNN": {
+        "point": 0.0129,
+        "ci_low": -0.0265,
+        "ci_high": 0.0475
+      },
+      "WDCNN": {
+        "point": -0.0102,
+        "ci_low": -0.0375,
+        "ci_high": 0.016
+      },
+      "ResNet-1D": {
+        "point": -0.0043,
+        "ci_low": -0.0389,
+        "ci_high": 0.0279
+      }
+    },
+    "fixed_hz": {
+      "Env-RF": {
+        "A2B2_mean_macro_f1": 0.3316
+      },
+      "Env-XGBoost": {
+        "A2B2_mean_macro_f1": 0.3547
+      }
+    },
+    "order_minus_fixed_hz": {
+      "Env-RF": {
+        "point": 0.0964,
+        "ci_low": 0.0573,
+        "ci_high": 0.1323
+      },
+      "Env-XGBoost": {
+        "point": 0.0757,
+        "ci_low": 0.0443,
+        "ci_high": 0.1084
+      }
+    },
+    "max_deep_minus_max_fixed_hz_env": {
+      "point": 0.0019,
+      "ci_low": -0.0466,
+      "ci_high": 0.0532,
+      "p_one_sided_deep_superior_boot": 0.4646
+    },
+    "mean_deep_minus_mean_fixed_hz_env": {
+      "point": -0.0439,
+      "ci_low": -0.0868,
+      "ci_high": -0.0006
+    },
+    "fixed_hz_per_pair": {
+      "Env-RF": {
+        "CWRU_to_Paderborn": 0.2421,
+        "CWRU_to_HUST": 0.2136,
+        "Paderborn_to_CWRU": 0.419,
+        "Paderborn_to_HUST": 0.4917,
+        "HUST_to_CWRU": 0.2877,
+        "HUST_to_Paderborn": 0.3352
+      },
+      "Env-XGBoost": {
+        "CWRU_to_Paderborn": 0.2938,
+        "CWRU_to_HUST": 0.3583,
+        "Paderborn_to_CWRU": 0.4399,
+        "Paderborn_to_HUST": 0.4593,
+        "HUST_to_CWRU": 0.2959,
+        "HUST_to_Paderborn": 0.281
+      }
+    }
+  }
+}

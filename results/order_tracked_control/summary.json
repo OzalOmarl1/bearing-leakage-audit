@@ -1,0 +1,32 @@
+{
+  "spr": 512,
+  "window": "2048 angle-domain samples = 4 revolutions, 50% overlap, <=60 per recording",
+  "mean_macro_f1": {
+    "B1_InDataset": {
+      "Env-MLP": 0.6182,
+      "OT-1D-CNN": 0.4151,
+      "OT-ResNet-1D": 0.4438,
+      "OT-WDCNN": 0.4889
+    },
+    "B2_CrossDataset": {
+      "Env-MLP": 0.4394,
+      "OT-1D-CNN": 0.304,
+      "OT-ResNet-1D": 0.3125,
+      "OT-WDCNN": 0.3367
+    }
+  },
+  "mean_ece": {
+    "B1_InDataset": {
+      "Env-MLP": 0.1798,
+      "OT-1D-CNN": 0.3949,
+      "OT-ResNet-1D": 0.4378,
+      "OT-WDCNN": 0.3325
+    },
+    "B2_CrossDataset": {
+      "Env-MLP": 0.3006,
+      "OT-1D-CNN": 0.4208,
+      "OT-ResNet-1D": 0.5185,
+      "OT-WDCNN": 0.353
+    }
+  }
+}

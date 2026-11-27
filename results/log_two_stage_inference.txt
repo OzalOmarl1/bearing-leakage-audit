@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "B": 10000,
+  "stage_1": "target bearing clusters (class-stratified, shared per target dataset)",
+  "stage_2": "seeds resampled with replacement within each transfer pair (shared across models)"
+ },
+ "Delta_leak_B2": {
+  "Env-RF": {
+   "point": 0.0394,
+   "ci_low": -0.0066,
+   "ci_high": 0.0874
+  },
+  "Env-XGBoost": {
+   "point": 0.009,
+   "ci_low": -0.0406,
+   "ci_high": 0.0576
+  },
+  "1D-CNN": {
+   "point": 0.0129,
+   "ci_low": -0.0443,
+   "ci_high": 0.0654
+  },
+  "WDCNN": {
+   "point": -0.0102,
+   "ci_low": -0.0635,
+   "ci_high": 0.0401
+  },
+  "ResNet-1D": {
+   "point": -0.0043,
+   "ci_low": -0.0511,
+   "ci_high": 0.0407
+  }
+ },
+ "order_minus_fixed_hz": {
+  "Env-RF": {
+   "point": 0.0964,
+   "ci_low": 0.0474,
+   "ci_high": 0.1433
+  },
+  "Env-XGBoost": {
+   "point": 0.0757,
+   "ci_low": 0.0327,
+   "ci_high": 0.1211
+  }
+ },
+ "H3_max_deep_minus_max_env": {
+  "point": -0.0739,
+  "ci_low": -0.1517,
+  "ci_high": -0.0036,
+  "p_one_sided_deep_superior_boot": 0.9808,
+  "p_tost_noninferiority_env_delta_0.03_boot": 0.0017
+ },
+ "H3_mean_deep_minus_mean_env": {
+  "point": -0.13,
+  "ci_low": -0.1887,
+  "ci_high": -0.0677,
+  "p_one_sided_deep_superior_boot": 0.9999,
+  "p_tost_noninferiority_env_delta_0.03_boot": 0.0
+ },
+ "max_deep_minus_max_fixed_hz_env": {
+  "point": 0.0019,
+  "ci_low": -0.0686,
+  "ci_high": 0.074,
+  "p_one_sided_deep_superior_boot": 0.4789
+ }
+}

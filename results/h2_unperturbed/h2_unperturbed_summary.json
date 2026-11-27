@@ -1,0 +1,232 @@
+{
+  "note": "Unperturbed H2 re-run (amendment_002). CIs: paired stratified bearing-cluster bootstrap, B=10000, seeds pooled within bearing.",
+  "point_means_seed_runs": {
+    "A2_CrossBearing": {
+      "1D-CNN": {
+        "global_leaky": 0.4736,
+        "instance": 0.5016,
+        "train_only": 0.4341
+      },
+      "Env-RF": {
+        "global_leaky": 0.5936,
+        "instance": 0.5347,
+        "train_only": 0.5936
+      },
+      "Env-XGBoost": {
+        "global_leaky": 0.5834,
+        "instance": 0.5818,
+        "train_only": 0.5834
+      },
+      "ResNet-1D": {
+        "global_leaky": 0.4908,
+        "instance": 0.499,
+        "train_only": 0.4765
+      },
+      "WDCNN": {
+        "global_leaky": 0.4348,
+        "instance": 0.4966,
+        "train_only": 0.459
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "1D-CNN": {
+        "global_leaky": 0.4818,
+        "instance": 0.4848,
+        "train_only": 0.4423
+      },
+      "Env-RF": {
+        "global_leaky": 0.5781,
+        "instance": 0.516,
+        "train_only": 0.5781
+      },
+      "Env-XGBoost": {
+        "global_leaky": 0.5837,
+        "instance": 0.5536,
+        "train_only": 0.5837
+      },
+      "ResNet-1D": {
+        "global_leaky": 0.4761,
+        "instance": 0.4753,
+        "train_only": 0.4884
+      },
+      "WDCNN": {
+        "global_leaky": 0.463,
+        "instance": 0.4971,
+        "train_only": 0.481
+      }
+    }
+  },
+  "cluster_contrasts": {
+    "A2_CrossBearing": {
+      "Env-RF": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0589,
+          "boot_mean": -0.0376,
+          "ci_low": -0.0702,
+          "ci_high": -0.0059
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0016,
+          "boot_mean": -0.0026,
+          "ci_low": -0.0342,
+          "ci_high": 0.0265
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0396,
+          "boot_mean": 0.0253,
+          "ci_low": -0.0001,
+          "ci_high": 0.0504
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0676,
+          "boot_mean": 0.0411,
+          "ci_low": -0.0014,
+          "ci_high": 0.0819
+        }
+      },
+      "WDCNN": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0242,
+          "boot_mean": -0.015,
+          "ci_low": -0.0343,
+          "ci_high": 0.0068
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0376,
+          "boot_mean": 0.0222,
+          "ci_low": -0.0233,
+          "ci_high": 0.0674
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0143,
+          "boot_mean": 0.0079,
+          "ci_low": -0.0332,
+          "ci_high": 0.0479
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0226,
+          "boot_mean": 0.0146,
+          "ci_low": -0.04,
+          "ci_high": 0.0675
+        }
+      }
+    },
+    "A2_CrossCondition_3Class": {
+      "Env-RF": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0621,
+          "boot_mean": -0.0404,
+          "ci_low": -0.0843,
+          "ci_high": 0.005
+        }
+      },
+      "Env-XGBoost": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0,
+          "boot_mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0301,
+          "boot_mean": -0.021,
+          "ci_low": -0.0526,
+          "ci_high": 0.015
+        }
+      },
+      "1D-CNN": {
+        "Delta_norm_global_minus_train": {
+          "point": 0.0395,
+          "boot_mean": 0.0226,
+          "ci_low": -0.0192,
+          "ci_high": 0.0629
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.0425,
+          "boot_mean": 0.022,
+          "ci_low": -0.0219,
+          "ci_high": 0.0706
+        }
+      },
+      "WDCNN": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0181,
+          "boot_mean": -0.0121,
+          "ci_low": -0.035,
+          "ci_high": 0.0116
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": 0.016,
+          "boot_mean": 0.01,
+          "ci_low": -0.036,
+          "ci_high": 0.0534
+        }
+      },
+      "ResNet-1D": {
+        "Delta_norm_global_minus_train": {
+          "point": -0.0123,
+          "boot_mean": -0.0086,
+          "ci_low": -0.0565,
+          "ci_high": 0.0385
+        },
+        "Delta_inst_instance_minus_train_EXPLORATORY": {
+          "point": -0.0131,
+          "boot_mean": -0.0092,
+          "ci_low": -0.0646,
+          "ci_high": 0.046
+        }
+      }
+    }
+  },
+  "cross_rig_point_means": {
+    "1D-CNN": {
+      "global_leaky": 0.2604,
+      "instance": 0.2824,
+      "train_only": 0.2549
+    },
+    "Env-RF": {
+      "global_leaky": 0.3725,
+      "instance": 0.2962,
+      "train_only": 0.428
+    },
+    "Env-XGBoost": {
+      "global_leaky": 0.3794,
+      "instance": 0.3075,
+      "train_only": 0.4304
+    },
+    "ResNet-1D": {
+      "global_leaky": 0.2828,
+      "instance": 0.2285,
+      "train_only": 0.2862
+    },
+    "WDCNN": {
+      "global_leaky": 0.2844,
+      "instance": 0.275,
+      "train_only": 0.3566
+    }
+  }
+}

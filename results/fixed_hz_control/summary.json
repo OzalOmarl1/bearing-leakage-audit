@@ -1,0 +1,13 @@
+{
+  "features": "fixed-Hz envelope spectrum, 145 bins 10-450 Hz + 4 scalar indicators (149), no rpm / bearing geometry",
+  "mean_macro_f1": {
+    "B1_InDataset": {
+      "Env-RF": 0.5871,
+      "Env-XGBoost": 0.5634
+    },
+    "B2_CrossDataset": {
+      "Env-RF": 0.3316,
+      "Env-XGBoost": 0.3547
+    }
+  }
+}
