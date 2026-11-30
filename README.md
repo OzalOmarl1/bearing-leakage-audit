@@ -10,7 +10,7 @@
 [![Preregistered](https://img.shields.io/badge/study-preregistered-blueviolet)](protocol/preregistration.md)
 [![Tests](https://img.shields.io/badge/leakage%20tests-pytest-brightgreen)](tests/test_phase2_mandatory.py)
 
-Ozal Omarli · Ali Arı
+Ozal OMARLI [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4351--6481-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4351-6481) · Ali ARI [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--2702--2982-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-2702-2982)  
 OSTİM Technical University, Ankara, Türkiye
 
 </div>
@@ -32,10 +32,10 @@ The two factors are crossed in a 2 × 2 design and evaluated on **3 public datas
 |---|---|---|
 | 1 | **Window-level splitting inflates in-dataset Macro-F1 by 0.34–0.57.** The inflation is confirmed at the level of 44 individual bearings (per-bearing accuracy +0.27 to +0.53, Holm-adjusted Wilcoxon *p* < 10⁻⁵). | [Table](#the-2--2-factorial-result), Fig. 1 |
 | 2 | **The leakage advantage does not carry over to an unseen rig.** Cross-rig Δ<sub>leakage</sub> lies between −0.01 and +0.04 for every model, and all 95% intervals include zero. | Fig. 1 |
-| 3 | **Source-only cross-rig transfer stays close to chance for every model** (balanced accuracy 0.36–0.52). | Fig. 3 |
+| 3 | **Source-only cross-rig transfer stays close to chance for every model** (balanced accuracy 0.36–0.52). | Fig. 2 |
 | 4 | **Representation and metadata, not the classifier family, drive the remaining differences.** Envelope features normalized by shaft speed and bearing geometry transfer best, with trees *and* with a neural network (Env-MLP 0.439). Without the kinematic metadata, deep and envelope models do not differ (+0.002, 95% CI [−0.069, +0.070]). | [Controls](#what-drives-cross-rig-differences) |
 | 5 | **Raw-waveform networks do not beat a one-feature baseline.** A Random Forest on the window log-RMS reaches 0.380. Order tracking, augmentation, test-time AdaBN, and pooled-source training do not change this. | [Controls](#what-drives-cross-rig-differences) |
-| 6 | **Leaky splits hide overconfidence.** ResNet-1D looks perfectly calibrated under leakage (ECE 0.002) but keeps 91.5% mean confidence at 34.8% accuracy across rigs (ECE 0.57). Temperature scaling reduces deep-network ECE to 0.19–0.32. | Fig. 6 |
+| 6 | **Leaky splits hide overconfidence.** ResNet-1D looks perfectly calibrated under leakage (ECE 0.002) but keeps 91.5% mean confidence at 34.8% accuracy across rigs (ECE 0.57). Temperature scaling reduces deep-network ECE to 0.19–0.32. | Fig. 3 |
 
 ## Study design
 
@@ -107,7 +107,7 @@ Mean source-only cross-rig Macro-F1 (A2, B2, all six pairs), with two-stage 95% 
 
 <p align="center">
   <img src="docs/figures/fig3_h3_cross_dataset_heatmap_and_tuning.png" width="900" alt="Cross-rig Macro-F1 heatmap per transfer pair and the effect of equal-budget tuning">
-  <br><em>Figure 3. (a) Cross-rig Macro-F1 for each directed transfer pair. (b) Untuned vs. equal-budget tuned configurations.</em>
+  <br><em>Figure 2. (a) Cross-rig Macro-F1 for each directed transfer pair. (b) Untuned vs. equal-budget tuned configurations.</em>
 </p>
 
 The envelope lead is concentrated in the two pairs with CWRU as target. Without CWRU as target, the best deep and the best envelope model are indistinguishable (−0.008, 95% CI [−0.100, +0.081]).
@@ -116,7 +116,7 @@ The envelope lead is concentrated in the two pairs with CWRU as target. Without 
 
 <p align="center">
   <img src="docs/figures/fig6_h4_calibration_overconfidence.png" width="900" alt="Expected calibration error and overconfidence gap across the 2x2 cells">
-  <br><em>Figure 6. ECE across the 2 × 2 cells, and accuracy vs. overconfidence in the leakage-free cross-rig cell.</em>
+  <br><em>Figure 3. ECE across the 2 × 2 cells, and accuracy vs. overconfidence in the leakage-free cross-rig cell.</em>
 </p>
 
 <details>
@@ -162,7 +162,7 @@ The envelope lead is concentrated in the two pairs with CWRU as target. Without 
 The pipeline was run on Windows. Paths are relative to the repository root.
 
 ```bash
-git clone <repository-url> bearing-leakage-audit
+git clone https://github.com/OzalOmarl1/bearing-leakage-audit.git
 cd bearing-leakage-audit
 uv sync                                                       # locked environment
 
@@ -228,10 +228,11 @@ If you use this code or protocol, please cite the article (citation details will
 
 ```bibtex
 @misc{omarli2026leakage,
-  author = {Omarli, Ozal and Ar{\i}, Ali},
+  author = {OMARLI, Ozal and ARI, Ali},
   title  = {Partitioning Leakage versus Cross-Rig Domain Shift in Vibration-Based Bearing Fault Diagnosis:
             A Preregistered Factorial Audit},
   year   = {2026},
+  howpublished = {\url{https://github.com/OzalOmarl1/bearing-leakage-audit}},
   note   = {Code and protocol repository; article under review at the International Journal of
             Prognostics and Health Management}
 }
@@ -243,4 +244,4 @@ The code is released under the [MIT License](LICENSE). The datasets remain under
 
 ## Contact
 
-Questions and reproduction issues are welcome through [GitHub Issues](../../issues). For other matters, contact Ozal Omarli (ozalomerli011@gmail.com).
+Questions and reproduction issues are welcome through [GitHub Issues](../../issues). For other matters, contact Ozal OMARLI (ozalomerli011@gmail.com).

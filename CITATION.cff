@@ -5,13 +5,16 @@ type: software
 version: 1.0.0
 date-released: 2026-11-28
 license: MIT
+repository-code: "https://github.com/OzalOmarl1/bearing-leakage-audit"
+url: "https://github.com/OzalOmarl1/bearing-leakage-audit"
 authors:
-  - family-names: Omarli
+  - family-names: OMARLI
     given-names: Ozal
     orcid: "https://orcid.org/0009-0009-4351-6481"
     affiliation: "OSTİM Technical University, Ankara, Türkiye"
-  - family-names: Arı
+  - family-names: ARI
     given-names: Ali
+    orcid: "https://orcid.org/0000-0003-2702-2982"
     affiliation: "OSTİM Technical University, Ankara, Türkiye"
 keywords:
   - bearing fault diagnosis
