@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw and processed data (download with scripts/download_datasets.py; see data_manifest.csv)
+data/
+
+# Large derived artifacts (archived on Zenodo)
+results/**/*.npz
+results/**/*.npy
+results/**/checkpoints/
+results/**/cms/
+archive_pre_cwru_fix/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
